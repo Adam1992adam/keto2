@@ -1,0 +1,591 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="FREE Keto Smoothies & Snacks Ebook - 30+ Delicious Recipes"
+  description="Download your free ebook with 30+ irresistible keto smoothie and snack recipes. Quick, easy, and under 5g net carbs per serving!"
+>
+  
+  <style>
+    /* Clean Modern Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap');
+    
+    :root {
+      --primary: #D4988D;
+      --primary-dark: #B87D71;
+      --accent: #E8C4A8;
+      --text: #4A4A4A;
+      --text-light: #757575;
+      --bg: #FAFAFA;
+      --white: #FFFFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--bg);
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Subtle Animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatSubtle {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    .animate-fade {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
+    .animate-float {
+      animation: floatSubtle 3s ease-in-out infinite;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Form Styles */
+    .form-input {
+      width: 100%;
+      padding: 1rem 1.25rem;
+      border: 2px solid #E8E8E8;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background: white;
+      transition: all 0.3s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(212, 152, 141, 0.1);
+    }
+
+    .form-input::placeholder {
+      color: #B8B8B8;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 1.1rem 2rem;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(212, 152, 141, 0.3);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(212, 152, 141, 0.4);
+    }
+
+    /* Card Styles */
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Badge */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: white;
+      padding: 0.5rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1.25rem;
+      }
+    }
+  </style>
+
+  <!-- Hero Section -->
+  <section class="py-16 md:py-24" style="background: linear-gradient(to bottom, #FFF5F0 0%, #FFFFFF 100%);">
+    <div class="container">
+      <div class="text-center max-w-3xl mx-auto animate-fade">
+        
+        <!-- Badge -->
+        <div class="inline-block mb-6">
+          <div class="badge" style="color: var(--primary-dark);">
+            <span>✨</span>
+            <span>100% Free • Instant Download</span>
+          </div>
+        </div>
+        
+        <!-- Main Headline -->
+        <h1 class="font-display text-4xl md:text-6xl font-bold mb-5 leading-tight" style="color: var(--text);">
+          Keto Smoothies<br/>
+          <span style="color: var(--primary);">& Snacks</span>
+        </h1>
+        
+        <!-- Subheadline -->
+        <p class="text-xl md:text-2xl mb-6 font-light" style="color: var(--text-light);">
+          30+ Delicious Recipes That Won't Break Your Macros
+        </p>
+        
+        <!-- Description -->
+        <p class="text-lg mb-10 leading-relaxed" style="color: var(--text-light);">
+          Discover guilt-free smoothies and snacks that satisfy your cravings while keeping you in ketosis. Perfect for busy days and sweet tooth emergencies!
+        </p>
+
+        <!-- CTA Arrow -->
+        <div class="text-3xl animate-float" style="color: var(--primary);">
+          <a href="#download">↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Download Section -->
+  <section id="download" class="py-16 md:py-20">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+        
+        <!-- Left: Book Cover -->
+        <div class="animate-fade order-2 lg:order-1">
+          <div class="relative max-w-md mx-auto">
+            <!-- Image placeholder with 2:3 aspect ratio -->
+            <div class="aspect-[2/3] rounded-3xl shadow-2xl overflow-hidden bg-gradient-to-br from-pink-200 via-fuchsia-200 to-rose-200">
+              <!-- Replace this div with your actual image -->
+              <img 
+                src="/images/book-cover.jpg" 
+                alt="Keto Smoothies & Snacks Ebook Cover" 
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <!-- Fallback if image doesn't exist -->
+              <div class="w-full h-full flex items-center justify-center p-8" style="display: none;">
+                <div class="text-center">
+                  <div class="text-8xl mb-4">🥤</div>
+                  <p class="text-white font-bold text-lg bg-pink-600/80 px-6 py-3 rounded-xl shadow-md">
+                    Book Cover Image
+                  </p>
+                  <p class="text-pink-900 text-sm mt-3">
+                    Add your image to:<br/>
+                    <code class="bg-white/60 px-2 py-1 rounded text-xs">
+                      public/images/keto-smoothies-snacks-cover.jpg
+                    </code>
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- FREE Badge -->
+            <div class="absolute -top-3 -right-3 bg-gradient-to-br from-yellow-300 to-yellow-500 text-gray-900 px-5 py-2.5 rounded-full shadow-lg transform rotate-12">
+              <p class="font-bold text-base">FREE</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="animate-fade order-1 lg:order-2" style="animation-delay: 0.15s;">
+          <div class="card" style="padding: 2.5rem;">
+            
+            <!-- Form Header -->
+            <div class="text-center mb-8">
+              <h2 class="font-display text-3xl md:text-4xl font-bold mb-3" style="color: var(--text);">
+                Get Your Free Copy
+              </h2>
+              <p class="text-base" style="color: var(--text-light);">
+                Join 15,000+ readers enjoying delicious keto recipes
+              </p>
+            </div>
+
+            <!-- Form -->
+            <form 
+              id="ebookForm"
+              class="space-y-5"
+            >
+              <!-- First Name -->
+              <div>
+                <label for="firstName" class="block text-sm font-semibold mb-2" style="color: var(--text);">
+                  First Name
+                </label>
+                <input 
+                  type="text" 
+                  id="firstName"
+                  name="firstName"
+                  required
+                  class="form-input"
+                  placeholder="Sarah"
+                />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="email" class="block text-sm font-semibold mb-2" style="color: var(--text);">
+                  Email Address
+                </label>
+                <input 
+                  type="email" 
+                  id="email"
+                  name="email"
+                  required
+                  class="form-input"
+                  placeholder="sarah@example.com"
+                />
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn-submit">
+                📥 Download Free Ebook Now
+              </button>
+
+              <!-- Privacy -->
+              <p class="text-xs text-center leading-relaxed" style="color: var(--text-light);">
+                🔒 We respect your privacy. Unsubscribe anytime.
+              </p>
+            </form>
+
+            <!-- Trust Badges -->
+            <div class="mt-6 flex items-center justify-center gap-5 text-sm flex-wrap">
+              <div class="flex items-center gap-1">
+                <span class="text-yellow-500">★★★★★</span>
+                <span class="font-semibold ml-1" style="color: var(--text);">4.9/5</span>
+              </div>
+              <span style="color: var(--text-light);">•</span>
+              <span class="font-semibold" style="color: var(--text);">15,000+ Downloads</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="container py-8">
+    <div style="height: 1px; background: linear-gradient(to right, transparent, #E0E0E0, transparent);"></div>
+  </div>
+
+  <!-- What's Inside -->
+  <section class="py-16">
+    <div class="container">
+      <div class="text-center mb-14 max-w-3xl mx-auto">
+        <div class="inline-block badge mb-5" style="color: var(--primary-dark); background: #FFF5F0;">
+          What's Inside
+        </div>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mb-4" style="color: var(--text);">
+          Your Free Ebook Includes
+        </h2>
+        <p class="text-lg" style="color: var(--text-light);">
+          Over 70 pages of delicious recipes and expert nutrition tips
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        
+        <!-- Feature 1 -->
+        <div class="card text-center">
+          <div class="text-5xl mb-4">🥤</div>
+          <h3 class="font-display text-xl font-bold mb-2" style="color: var(--text);">
+            20 Keto Smoothies
+          </h3>
+          <p class="text-sm" style="color: var(--text-light);">
+            Creamy blends from berry to chocolate. Perfect for breakfast.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="card text-center">
+          <div class="text-5xl mb-4">🧀</div>
+          <h3 class="font-display text-xl font-bold mb-2" style="color: var(--text);">
+            15 Savory Snacks
+          </h3>
+          <p class="text-sm" style="color: var(--text-light);">
+            Crunchy cheese crisps and spicy nuts. Guilt-free snacking.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="card text-center">
+          <div class="text-5xl mb-4">🍫</div>
+          <h3 class="font-display text-xl font-bold mb-2" style="color: var(--text);">
+            Sweet Treats
+          </h3>
+          <p class="text-sm" style="color: var(--text-light);">
+            Fat bombs that taste like dessert but keep you in ketosis.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="card text-center">
+          <div class="text-5xl mb-4">📊</div>
+          <h3 class="font-display text-xl font-bold mb-2" style="color: var(--text);">
+            Complete Macros
+          </h3>
+          <p class="text-sm" style="color: var(--text-light);">
+            Detailed nutritional info for every single recipe.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="card text-center">
+          <div class="text-5xl mb-4">⏰</div>
+          <h3 class="font-display text-xl font-bold mb-2" style="color: var(--text);">
+            Quick Recipes
+          </h3>
+          <p class="text-sm" style="color: var(--text-light);">
+            Most ready in 10 minutes. Perfect for busy schedules.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="card text-center">
+          <div class="text-5xl mb-4">💡</div>
+          <h3 class="font-display text-xl font-bold mb-2" style="color: var(--text);">
+            Expert Tips
+          </h3>
+          <p class="text-sm" style="color: var(--text-light);">
+            Ingredient swaps and tricks for perfect results.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="container py-8">
+    <div style="height: 1px; background: linear-gradient(to right, transparent, #E0E0E0, transparent);"></div>
+  </div>
+
+  <!-- Recipe Preview -->
+  <section class="py-16">
+    <div class="container">
+      <div class="text-center mb-14 max-w-3xl mx-auto">
+        <div class="inline-block badge mb-5" style="color: var(--primary-dark); background: #FFF5F0;">
+          Sneak Peek
+        </div>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mb-4" style="color: var(--text);">
+          Reader Favorites
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        
+        <!-- Recipe 1 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+          <div class="p-6" style="background: linear-gradient(135deg, #F3E5F5 0%, #E1BEE7 100%);">
+            <div class="text-5xl mb-3">🫐</div>
+            <h3 class="font-display text-2xl font-bold mb-2" style="color: var(--text);">
+              Berry Bliss Smoothie
+            </h3>
+            <p class="mb-4 text-sm" style="color: var(--text-light);">
+              Creamy blend of berries, coconut cream, and MCT oil
+            </p>
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="bg-white/70 rounded-lg p-2">
+                <p class="text-xl font-bold" style="color: var(--primary);">3g</p>
+                <p class="text-xs" style="color: var(--text-light);">Net Carbs</p>
+              </div>
+              <div class="bg-white/70 rounded-lg p-2">
+                <p class="text-xl font-bold" style="color: var(--primary);">15g</p>
+                <p class="text-xs" style="color: var(--text-light);">Protein</p>
+              </div>
+              <div class="bg-white/70 rounded-lg p-2">
+                <p class="text-xl font-bold" style="color: var(--primary);">220</p>
+                <p class="text-xs" style="color: var(--text-light);">Calories</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+          <div class="p-6" style="background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);">
+            <div class="text-5xl mb-3">🧈</div>
+            <h3 class="font-display text-2xl font-bold mb-2" style="color: var(--text);">
+              Parmesan Crisps
+            </h3>
+            <p class="mb-4 text-sm" style="color: var(--text-light);">
+              Crispy, cheesy, perfect for movie nights
+            </p>
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="bg-white/70 rounded-lg p-2">
+                <p class="text-xl font-bold" style="color: #FF6F00;">1g</p>
+                <p class="text-xs" style="color: var(--text-light);">Net Carbs</p>
+              </div>
+              <div class="bg-white/70 rounded-lg p-2">
+                <p class="text-xl font-bold" style="color: #FF6F00;">8g</p>
+                <p class="text-xs" style="color: var(--text-light);">Protein</p>
+              </div>
+              <div class="bg-white/70 rounded-lg p-2">
+                <p class="text-xl font-bold" style="color: #FF6F00;">110</p>
+                <p class="text-xs" style="color: var(--text-light);">Calories</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="container py-8">
+    <div style="height: 1px; background: linear-gradient(to right, transparent, #E0E0E0, transparent);"></div>
+  </div>
+
+  <!-- Testimonials -->
+  <section class="py-16">
+    <div class="container">
+      <div class="text-center mb-14 max-w-3xl mx-auto">
+        <div class="inline-block badge mb-5" style="color: var(--primary-dark); background: #FFF5F0;">
+          Testimonials
+        </div>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mb-4" style="color: var(--text);">
+          What Readers Say
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        
+        <!-- Testimonial 1 -->
+        <div class="card">
+          <div class="text-yellow-500 text-lg mb-3">★★★★★</div>
+          <p class="mb-5 italic text-sm leading-relaxed" style="color: var(--text-light);">
+            "The chocolate avocado smoothie is incredible! I make it every morning."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);">
+              JM
+            </div>
+            <div>
+              <p class="font-semibold text-sm" style="color: var(--text);">Jessica M.</p>
+              <p class="text-xs" style="color: var(--text-light);">Lost 18 lbs</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="card">
+          <div class="text-yellow-500 text-lg mb-3">★★★★★</div>
+          <p class="mb-5 italic text-sm leading-relaxed" style="color: var(--text-light);">
+            "Finally, snacks without guilt! The cheese crisps are my favorite."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm" style="background: linear-gradient(135deg, #81C784 0%, #66BB6A 100%);">
+              LR
+            </div>
+            <div>
+              <p class="font-semibold text-sm" style="color: var(--text);">Lisa R.</p>
+              <p class="text-xs" style="color: var(--text-light);">3 months on keto</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="card">
+          <div class="text-yellow-500 text-lg mb-3">★★★★★</div>
+          <p class="mb-5 italic text-sm leading-relaxed" style="color: var(--text-light);">
+            "My kids love these recipes! The fat bombs are life-changing."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm" style="background: linear-gradient(135deg, #FFB74D 0%, #FF9800 100%);">
+              AK
+            </div>
+            <div>
+              <p class="font-semibold text-sm" style="color: var(--text);">Amanda K.</p>
+              <p class="text-xs" style="color: var(--text-light);">Mother of 2</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-20" style="background: linear-gradient(135deg, #FFF0EB 0%, #FFE5E0 100%);">
+    <div class="container">
+      <div class="max-w-2xl mx-auto text-center">
+        <div class="text-6xl mb-6 animate-float">✨</div>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mb-5" style="color: var(--text);">
+          Ready to Start?
+        </h2>
+        <p class="text-lg mb-8 leading-relaxed" style="color: var(--text-light);">
+          Download your free ebook and discover 30+ recipes that make keto delicious
+        </p>
+        <a href="#download" class="inline-block btn-submit" style="max-width: 350px;">
+          📥 Get My Free Ebook
+        </a>
+        <p class="mt-5 text-sm" style="color: var(--text-light);">
+          ✨ Instant download • 100% free
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('ebookForm');
+    
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Get form data
+      const firstName = document.getElementById('firstName').value;
+      const email = document.getElementById('email').value;
+      
+      // Here you can add your email service integration
+      // For now, just redirect to thank you page
+      
+      // Redirect to thank you page
+      window.location.href = '/thank-you';
+    });
+  </script>
+
+</BaseLayout>

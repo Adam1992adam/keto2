@@ -1,0 +1,245 @@
+---
+// Header Component
+---
+
+<header class="bg-white shadow-md sticky top-0 z-50">
+  <nav class="container-custom">
+    <div class="flex items-center justify-between h-20">
+      
+      <!-- Logo -->
+      <a href="/" class="flex items-center space-x-2 group">
+        <div class="text-4xl">🥑</div>
+        <div>
+          <h1 class="text-2xl font-display font-bold text-primary-700 group-hover:text-primary-600 transition-colors">
+            KetoLife
+          </h1>
+          <p class="text-xs text-gray-500 -mt-1">Low Carb Living</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="/" class="text-gray-700 hover:text-primary-600 font-semibold transition-colors">
+          Home
+        </a>
+        
+        <!-- Articles Dropdown -->
+        <div class="relative group">
+          <button class="text-gray-700 hover:text-primary-600 font-semibold transition-colors flex items-center">
+            Articles
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+            <a href="/articles" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-t-lg">
+              All Articles
+            </a>
+            <a href="/articles/keto-basics" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Keto Basics
+            </a>
+            <a href="/articles/low-carb-tips" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-b-lg">
+              Low Carb Tips
+            </a>
+          </div>
+        </div>
+
+        <!-- Recipes Dropdown -->
+        <div class="relative group">
+          <button class="text-gray-700 hover:text-primary-600 font-semibold transition-colors flex items-center">
+            Recipes
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+            <a href="/recipes" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-t-lg">
+              All Recipes
+            </a>
+            <a href="/recipes/breakfast" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Breakfast
+            </a>
+            <a href="/recipes/lunch" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Lunch
+            </a>
+            <a href="/recipes/dinner" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Dinner
+            </a>
+            <a href="/recipes/desserts" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-b-lg">
+              Desserts
+            </a>
+          </div>
+        </div>
+
+        <!-- Plans Dropdown - NEW -->
+        <div class="relative group">
+          <button class="text-gray-700 hover:text-primary-600 font-semibold transition-colors flex items-center">
+            Plans
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="absolute left-0 mt-2 w-56 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+            <a href="/plans" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-t-lg font-semibold">
+              All Plans & Programs
+            </a>
+            <div class="border-t border-gray-100"></div>
+            <a href="/plans#meal-plans" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Meal Plans
+            </a>
+            <a href="/plans#coaching" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Coaching Programs
+            </a>
+            <a href="/plans#challenges" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-b-lg">
+              30-Day Challenges
+            </a>
+          </div>
+        </div>
+
+        <!-- Free Resources Dropdown - NEW -->
+        <div class="relative group">
+          <button class="text-gray-700 hover:text-primary-600 font-semibold transition-colors flex items-center">
+            Free Resources
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="absolute left-0 mt-2 w-56 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+            <a href="/free-resources" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-t-lg font-semibold">
+              All Free Resources
+            </a>
+            <div class="border-t border-gray-100"></div>
+            <a href="/free-resources#ebooks" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Free Ebooks
+            </a>
+            <a href="/free-resources#guides" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700">
+              Beginner Guides
+            </a>
+            <a href="/free-resources#printables" class="block px-4 py-3 text-gray-700 hover:bg-primary-50 hover:text-primary-700 rounded-b-lg">
+              Printables & Tools
+            </a>
+          </div>
+        </div>
+        
+        <a href="/products" class="text-gray-700 hover:text-primary-600 font-semibold transition-colors">
+          Products
+        </a>
+      </div>
+
+      <!-- CTA Button (Desktop) -->
+      <div class="hidden md:block">
+        <a href="/free-resources" class="btn-primary">
+          Get Free Resources
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button 
+        id="mobile-menu-button"
+        class="md:hidden text-gray-700 hover:text-primary-600 focus:outline-none"
+        aria-label="Toggle menu"
+      >
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4">
+      <div class="flex flex-col space-y-3">
+        <a href="/" class="text-gray-700 hover:text-primary-600 font-semibold py-2">
+          Home
+        </a>
+        
+        <div>
+          <button class="text-gray-700 hover:text-primary-600 font-semibold py-2 w-full text-left flex items-center justify-between mobile-dropdown-trigger">
+            Articles
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="hidden pl-4 space-y-2 mt-2 mobile-dropdown-content">
+            <a href="/articles" class="block text-gray-600 hover:text-primary-600 py-1">All Articles</a>
+            <a href="/articles/keto-basics" class="block text-gray-600 hover:text-primary-600 py-1">Keto Basics</a>
+            <a href="/articles/low-carb-tips" class="block text-gray-600 hover:text-primary-600 py-1">Low Carb Tips</a>
+          </div>
+        </div>
+
+        <div>
+          <button class="text-gray-700 hover:text-primary-600 font-semibold py-2 w-full text-left flex items-center justify-between mobile-dropdown-trigger">
+            Recipes
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="hidden pl-4 space-y-2 mt-2 mobile-dropdown-content">
+            <a href="/recipes" class="block text-gray-600 hover:text-primary-600 py-1">All Recipes</a>
+            <a href="/recipes/breakfast" class="block text-gray-600 hover:text-primary-600 py-1">Breakfast</a>
+            <a href="/recipes/lunch" class="block text-gray-600 hover:text-primary-600 py-1">Lunch</a>
+            <a href="/recipes/dinner" class="block text-gray-600 hover:text-primary-600 py-1">Dinner</a>
+            <a href="/recipes/desserts" class="block text-gray-600 hover:text-primary-600 py-1">Desserts</a>
+          </div>
+        </div>
+
+        <div>
+          <button class="text-gray-700 hover:text-primary-600 font-semibold py-2 w-full text-left flex items-center justify-between mobile-dropdown-trigger">
+            Plans
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="hidden pl-4 space-y-2 mt-2 mobile-dropdown-content">
+            <a href="/plans" class="block text-gray-600 hover:text-primary-600 py-1">All Plans & Programs</a>
+            <a href="/plans#meal-plans" class="block text-gray-600 hover:text-primary-600 py-1">Meal Plans</a>
+            <a href="/plans#coaching" class="block text-gray-600 hover:text-primary-600 py-1">Coaching Programs</a>
+            <a href="/plans#challenges" class="block text-gray-600 hover:text-primary-600 py-1">30-Day Challenges</a>
+          </div>
+        </div>
+
+        <div>
+          <button class="text-gray-700 hover:text-primary-600 font-semibold py-2 w-full text-left flex items-center justify-between mobile-dropdown-trigger">
+            Free Resources
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="hidden pl-4 space-y-2 mt-2 mobile-dropdown-content">
+            <a href="/free-resources" class="block text-gray-600 hover:text-primary-600 py-1">All Free Resources</a>
+            <a href="/free-resources#ebooks" class="block text-gray-600 hover:text-primary-600 py-1">Free Ebooks</a>
+            <a href="/free-resources#guides" class="block text-gray-600 hover:text-primary-600 py-1">Beginner Guides</a>
+            <a href="/free-resources#printables" class="block text-gray-600 hover:text-primary-600 py-1">Printables & Tools</a>
+          </div>
+        </div>
+        
+        <a href="/products" class="text-gray-700 hover:text-primary-600 font-semibold py-2">
+          Products
+        </a>
+
+        <a href="/free-resources" class="btn-primary text-center mt-2">
+          Get Free Resources
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Mobile menu toggle
+  const menuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  menuButton?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+
+  // Mobile dropdown toggles
+  const dropdownTriggers = document.querySelectorAll('.mobile-dropdown-trigger');
+  
+  dropdownTriggers.forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const content = trigger.nextElementSibling;
+      content?.classList.toggle('hidden');
+    });
+  });
+</script>

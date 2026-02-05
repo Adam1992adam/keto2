@@ -1,0 +1,944 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="FREE Keto Desserts Cookbook - 60+ Guilt-Free Sweet Treats"
+  description="Download your free cookbook with 60+ incredible keto dessert recipes. From decadent chocolate cakes to creamy cheesecakes - all sugar-free!"
+>
+  
+  <style>
+    /* Premium Typography - Sweet & Elegant */
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap');
+    
+    :root {
+      --primary: #EC4899;
+      --primary-dark: #DB2777;
+      --secondary: #8B5CF6;
+      --accent: #F59E0B;
+      --dark: #1F2937;
+      --text: #374151;
+      --text-light: #6B7280;
+      --cream: #FFF7ED;
+      --pink-light: #FCE7F3;
+      
+      --gradient-pink: linear-gradient(135deg, #EC4899 0%, #F472B6 100%);
+      --gradient-purple: linear-gradient(135deg, #A855F7 0%, #C084FC 100%);
+      --gradient-sweet: linear-gradient(135deg, #EC4899 0%, #A855F7 100%);
+      --gradient-peach: linear-gradient(135deg, #FDBA74 0%, #FB923C 100%);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+      letter-spacing: -0.01em;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Advanced Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInRight {
+      from {
+        opacity: 0;
+        transform: translateX(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes scaleUp {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    @keyframes rotate {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: -1000px 0;
+      }
+      100% {
+        background-position: 1000px 0;
+      }
+    }
+
+    @keyframes pulse-soft {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+    }
+
+    .animate-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-down {
+      animation: fadeInDown 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-left {
+      animation: fadeInLeft 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-right {
+      animation: fadeInRight 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-scale {
+      animation: scaleUp 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Sparkle Effect */
+    .sparkle {
+      position: relative;
+    }
+
+    .sparkle::before,
+    .sparkle::after {
+      content: '✨';
+      position: absolute;
+      font-size: 1.5rem;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .sparkle::before {
+      top: -10px;
+      left: -30px;
+      animation-delay: 0s;
+    }
+
+    .sparkle::after {
+      bottom: -10px;
+      right: -30px;
+      animation-delay: 1.5s;
+    }
+
+    /* Grain Texture Overlay */
+    .grain-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0.025;
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Premium Card */
+    .premium-card {
+      background: white;
+      border-radius: 28px;
+      padding: 2.5rem;
+      box-shadow: 0 10px 40px rgba(236, 72, 153, 0.08);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(236, 72, 153, 0.1);
+    }
+
+    .premium-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(236, 72, 153, 0.08), transparent);
+      transition: left 0.6s;
+    }
+
+    .premium-card:hover::before {
+      left: 100%;
+    }
+
+    .premium-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 25px 70px rgba(236, 72, 153, 0.15);
+    }
+
+    /* Glowing Badge */
+    .glow-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: linear-gradient(135deg, rgba(236, 72, 153, 0.15) 0%, rgba(168, 85, 247, 0.15) 100%);
+      border: 2px solid rgba(236, 72, 153, 0.3);
+      padding: 0.85rem 1.75rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 30px rgba(236, 72, 153, 0.2);
+    }
+
+    /* Form Styling */
+    .form-input {
+      width: 100%;
+      padding: 1.2rem 1.5rem;
+      border: 2px solid #F3E8FF;
+      border-radius: 16px;
+      font-size: 1rem;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: white;
+      transition: all 0.3s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .form-input::placeholder {
+      color: #9CA3AF;
+    }
+
+    /* Premium Button */
+    .btn-premium {
+      width: 100%;
+      padding: 1.4rem 2rem;
+      background: var(--gradient-sweet);
+      color: white;
+      border: none;
+      border-radius: 16px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 30px rgba(236, 72, 153, 0.4);
+      font-family: 'Inter', sans-serif;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-premium::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: left 0.5s;
+    }
+
+    .btn-premium:hover::before {
+      left: 100%;
+    }
+
+    .btn-premium:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 45px rgba(236, 72, 153, 0.5);
+    }
+
+    .btn-premium:active {
+      transform: translateY(-2px);
+    }
+
+    /* Feature Icon Box */
+    .feature-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.25rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature-icon::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: inherit;
+      filter: blur(25px);
+      opacity: 0.5;
+      z-index: -1;
+    }
+
+    /* Dessert Card */
+    .dessert-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s ease;
+      border: 1px solid rgba(236, 72, 153, 0.08);
+    }
+
+    .dessert-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 25px 60px rgba(236, 72, 153, 0.18);
+    }
+
+    /* Stats Counter */
+    .stat-box {
+      text-align: center;
+      padding: 1.75rem;
+    }
+
+    .stat-number {
+      font-size: 2.75rem;
+      font-weight: 900;
+      background: var(--gradient-sweet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+      margin-bottom: 0.5rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Decorative Blob */
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.15;
+      z-index: -1;
+    }
+
+    /* Sweet Hearts Decoration */
+    .hearts-bg {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 2rem;
+      opacity: 0.1;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1.25rem;
+      }
+      
+      .stat-number {
+        font-size: 2.25rem;
+      }
+
+      .sparkle::before,
+      .sparkle::after {
+        display: none;
+      }
+    }
+  </style>
+
+  <!-- Grain Texture -->
+  <div class="grain-overlay"></div>
+
+  <!-- Hero Section - Sweet & Elegant -->
+  <section class="relative py-24 md:py-36 overflow-hidden" style="background: linear-gradient(180deg, #FCE7F3 0%, #FFF7ED 50%, #FFFFFF 100%);">
+    
+    <!-- Decorative Blobs -->
+    <div class="blob" style="width: 600px; height: 600px; background: #EC4899; top: -300px; right: -250px;"></div>
+    <div class="blob" style="width: 500px; height: 500px; background: #A855F7; bottom: -250px; left: -200px;"></div>
+    <div class="blob" style="width: 400px; height: 400px; background: #F59E0B; top: 50%; right: -100px;"></div>
+    
+    <!-- Hearts Background -->
+    <div class="hearts-bg">
+      <span class="heart" style="top: 10%; left: 10%;">💗</span>
+      <span class="heart" style="top: 20%; right: 15%; animation-delay: 1s;">🍰</span>
+      <span class="heart" style="bottom: 15%; left: 20%; animation-delay: 2s;">🧁</span>
+      <span class="heart" style="top: 60%; right: 25%; animation-delay: 3s;">🍪</span>
+    </div>
+    
+    <div class="container relative z-10">
+      <div class="text-center max-w-4xl mx-auto">
+        
+        <!-- Animated Badge -->
+        <div class="mb-10 animate-down">
+          <div class="glow-badge sparkle">
+            <span>🍰</span>
+            <span>100% FREE • 60+ Recipes • Zero Guilt</span>
+          </div>
+        </div>
+        
+        <!-- Main Headline -->
+        <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-black mb-8 leading-tight animate-up" style="animation-delay: 0.1s; color: var(--dark);">
+          Indulge in Sweet
+          <br/>
+          <span style="background: var(--gradient-sweet); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+            Keto Bliss
+          </span>
+        </h1>
+        
+        <!-- Subheadline -->
+        <p class="text-xl md:text-2xl lg:text-3xl mb-10 font-semibold animate-up" style="animation-delay: 0.2s; color: var(--text-light);">
+          60+ Decadent Sugar-Free Desserts That Taste Sinfully Delicious
+        </p>
+        
+        <!-- Description -->
+        <p class="text-lg md:text-xl mb-14 leading-relaxed max-w-2xl mx-auto animate-up" style="animation-delay: 0.3s; color: var(--text-light);">
+          From velvety chocolate cakes to creamy cheesecakes and crispy cookies. Satisfy your sweet tooth without breaking ketosis. Every recipe under 5g net carbs!
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-8 max-w-3xl mx-auto mb-14 animate-up" style="animation-delay: 0.4s;">
+          <div class="stat-box">
+            <span class="stat-number">60+</span>
+            <p class="text-sm font-bold" style="color: var(--text-light);">Sweet Recipes</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">5g</span>
+            <p class="text-sm font-bold" style="color: var(--text-light);">Max Net Carbs</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">35K+</span>
+            <p class="text-sm font-bold" style="color: var(--text-light);">Happy Bakers</p>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="animate-float" style="animation-delay: 0.5s;">
+          <a href="#download" class="inline-block text-5xl" style="color: var(--primary);">↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section id="download" class="py-20 md:py-28" style="background: white;">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center max-w-6xl mx-auto">
+        
+        <!-- Left: Book Cover -->
+<div class="animate-left">
+  <div class="relative max-w-md mx-auto">
+    <div class="aspect-[2/3] rounded-3xl shadow-2xl overflow-hidden transform hover:scale-105 transition-transform duration-500" style="box-shadow: 0 30px 80px rgba(236, 72, 153, 0.25);">
+      {/* Book Cover Image */}
+      <img 
+        src="/images/keto-desserts.jpg" 
+        alt="Keto Desserts Cookbook Cover" 
+        class="w-full h-full object-cover"
+      />
+    </div>
+            
+            <!-- FREE Badge -->
+            <div class="absolute -top-6 -right-6 bg-gradient-to-br from-yellow-300 via-yellow-400 to-yellow-500 text-gray-900 px-8 py-4 rounded-full shadow-2xl transform rotate-12 font-black text-xl animate-float" style="border: 3px solid white;">
+              FREE
+            </div>
+
+            <!-- Star Rating Badge -->
+            <div class="absolute -bottom-6 -left-6 bg-white px-7 py-4 rounded-2xl shadow-2xl flex items-center gap-3 border-2" style="border-color: var(--primary);">
+              <span class="text-yellow-400 text-2xl">★★★★★</span>
+              <span class="font-black text-xl" style="color: var(--text);">4.9/5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="animate-right">
+          <div class="premium-card">
+            
+            <!-- Form Header -->
+            <div class="mb-10">
+              <h2 class="font-display text-3xl md:text-5xl font-black mb-4" style="color: var(--dark);">
+                Get Your Free Cookbook
+              </h2>
+              <p class="text-lg md:text-xl" style="color: var(--text-light);">
+                Join 35,000+ dessert lovers creating guilt-free treats
+              </p>
+            </div>
+
+            <!-- Form -->
+            <form 
+              id="ebookForm"
+              action="https://docs.google.com/forms/d/e/1FAIpQLSeG8tEw0gfY1IMnvH7-dvTNEF-xpXFX2RdQLonxFwV5diAjoA/formResponse" 
+              method="POST"
+              target="hidden_iframe"
+              class="space-y-6"
+            >
+              <!-- First Name -->
+              <div>
+                <label for="firstName" class="block text-sm font-bold mb-3" style="color: var(--text);">
+                  First Name
+                </label>
+                <input 
+                  type="text" 
+                  id="firstName"
+                  name="entry.757525133"
+                  required
+                  class="form-input"
+                  placeholder="Sophie"
+                />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="email" class="block text-sm font-bold mb-3" style="color: var(--text);">
+                  Email Address
+                </label>
+                <input 
+                  type="email" 
+                  id="email"
+                  name="entry.915290787"
+                  required
+                  class="form-input"
+                  placeholder="sophie@example.com"
+                />
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn-premium">
+                🍰 Download Free Cookbook Now
+              </button>
+
+              <!-- Privacy Note -->
+              <p class="text-xs text-center leading-relaxed" style="color: var(--text-light);">
+                🔒 Your privacy is sacred. Zero spam. Cancel anytime with one click.
+              </p>
+            </form>
+
+            <!-- Trust Badges -->
+            <div class="mt-10 flex items-center justify-center gap-8 text-sm flex-wrap">
+              <div class="flex items-center gap-2">
+                <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                <span class="font-bold" style="color: var(--text);">Instant Access</span>
+              </div>
+              <span style="color: var(--text-light);">•</span>
+              <div class="flex items-center gap-2">
+                <svg class="w-6 h-6" style="color: var(--primary);" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                  <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                </svg>
+                <span class="font-bold" style="color: var(--text);">Email Delivery</span>
+              </div>
+              <span style="color: var(--text-light);">•</span>
+              <div class="flex items-center gap-2">
+                <svg class="w-6 h-6 text-purple-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                <span class="font-bold" style="color: var(--text);">PDF Format</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Inside Section -->
+  <section class="py-24 md:py-32 relative overflow-hidden" style="background: linear-gradient(180deg, #FFFFFF 0%, #FCE7F3 100%);">
+    
+    <div class="blob" style="width: 500px; height: 500px; background: #F9A8D4; top: -200px; left: -150px;"></div>
+    
+    <div class="container relative z-10">
+      <div class="text-center mb-20 max-w-3xl mx-auto">
+        <div class="inline-block px-6 py-2.5 rounded-full text-sm font-black mb-6" style="background: rgba(236, 72, 153, 0.15); color: var(--primary-dark);">
+          WHAT'S INSIDE
+        </div>
+        <h2 class="font-display text-4xl md:text-6xl font-black mb-6" style="color: var(--dark);">
+          Every Sweet Craving Covered
+        </h2>
+        <p class="text-xl md:text-2xl" style="color: var(--text-light);">
+          120+ pages of mouthwatering recipes, baking secrets, and pro tips
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto">
+        
+        <!-- Feature 1 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #EC4899 0%, #F472B6 100%);">
+            🍰
+          </div>
+          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4" style="color: var(--text);">
+            Decadent Cakes
+          </h3>
+          <p class="text-lg" style="color: var(--text-light);">
+            Chocolate lava cakes, cheesecakes, layer cakes. Moist, fluffy, absolutely divine.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #A855F7 0%, #C084FC 100%);">
+            🧁
+          </div>
+          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4" style="color: var(--text);">
+            Cupcakes & Muffins
+          </h3>
+          <p class="text-lg" style="color: var(--text-light);">
+            Perfect for parties or snacking. Vanilla, chocolate, red velvet, and more.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);">
+            🍪
+          </div>
+          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4" style="color: var(--text);">
+            Cookies & Bars
+          </h3>
+          <p class="text-lg" style="color: var(--text-light);">
+            Crispy cookies, fudgy brownies, blondies. Perfect texture every time.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #06B6D4 0%, #22D3EE 100%);">
+            🍨
+          </div>
+          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4" style="color: var(--text);">
+            Ice Cream & Frozen
+          </h3>
+          <p class="text-lg" style="color: var(--text-light);">
+            Creamy ice cream, popsicles, frozen yogurt. Cool down guilt-free.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #10B981 0%, #34D399 100%);">
+            🥧
+          </div>
+          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4" style="color: var(--text);">
+            Pies & Tarts
+          </h3>
+          <p class="text-lg" style="color: var(--text-light);">
+            Flaky crusts, silky fillings. Apple, pumpkin, lemon meringue, pecan.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #EF4444 0%, #F87171 100%);">
+            🍫
+          </div>
+          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4" style="color: var(--text);">
+            Chocolate Heaven
+          </h3>
+          <p class="text-lg" style="color: var(--text-light);">
+            Truffles, fudge, mousse, bark. For serious chocolate lovers only.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipe Preview -->
+  <section class="py-24 md:py-32" style="background: white;">
+    <div class="container">
+      <div class="text-center mb-20 max-w-3xl mx-auto">
+        <div class="inline-block px-6 py-2.5 rounded-full text-sm font-black mb-6" style="background: rgba(168, 85, 247, 0.15); color: var(--secondary);">
+          FEATURED RECIPES
+        </div>
+        <h2 class="font-display text-4xl md:text-6xl font-black mb-6" style="color: var(--dark);">
+          Crowd Favorites
+        </h2>
+        <p class="text-xl md:text-2xl" style="color: var(--text-light);">
+          The desserts our community can't stop making
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+        
+        <!-- Recipe 1 -->
+        <div class="dessert-card">
+          <div class="p-10" style="background: linear-gradient(135deg, #FDE68A 0%, #FCD34D 100%);">
+            <div class="text-7xl mb-5 text-center">🍰</div>
+            <h3 class="font-display text-3xl md:text-4xl font-black mb-4 text-center" style="color: var(--text);">
+              Triple Chocolate Cake
+            </h3>
+            <p class="mb-8 text-lg text-center leading-relaxed" style="color: var(--text-light);">
+              Rich, moist, intensely chocolatey. Three layers of pure bliss.
+            </p>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-white/90 rounded-2xl p-4 text-center shadow-sm">
+                <p class="text-2xl md:text-3xl font-black" style="color: #F59E0B;">4g</p>
+                <p class="text-xs mt-1.5 font-bold" style="color: var(--text-light);">Net Carbs</p>
+              </div>
+              <div class="bg-white/90 rounded-2xl p-4 text-center shadow-sm">
+                <p class="text-2xl md:text-3xl font-black" style="color: #F59E0B;">6g</p>
+                <p class="text-xs mt-1.5 font-bold" style="color: var(--text-light);">Protein</p>
+              </div>
+              <div class="bg-white/90 rounded-2xl p-4 text-center shadow-sm">
+                <p class="text-2xl md:text-3xl font-black" style="color: #F59E0B;">35min</p>
+                <p class="text-xs mt-1.5 font-bold" style="color: var(--text-light);">Bake Time</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="dessert-card">
+          <div class="p-10" style="background: linear-gradient(135deg, #F9A8D4 0%, #F472B6 100%);">
+            <div class="text-7xl mb-5 text-center">🧁</div>
+            <h3 class="font-display text-3xl md:text-4xl font-black mb-4 text-center" style="color: var(--text);">
+              Vanilla Dream Cupcakes
+            </h3>
+            <p class="mb-8 text-lg text-center leading-relaxed" style="color: var(--text-light);">
+              Light, fluffy, topped with silky buttercream frosting.
+            </p>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-white/90 rounded-2xl p-4 text-center shadow-sm">
+                <p class="text-2xl md:text-3xl font-black" style="color: #EC4899;">3g</p>
+                <p class="text-xs mt-1.5 font-bold" style="color: var(--text-light);">Net Carbs</p>
+              </div>
+              <div class="bg-white/90 rounded-2xl p-4 text-center shadow-sm">
+                <p class="text-2xl md:text-3xl font-black" style="color: #EC4899;">5g</p>
+                <p class="text-xs mt-1.5 font-bold" style="color: var(--text-light);">Protein</p>
+              </div>
+              <div class="bg-white/90 rounded-2xl p-4 text-center shadow-sm">
+                <p class="text-2xl md:text-3xl font-black" style="color: #EC4899;">25min</p>
+                <p class="text-xs mt-1.5 font-bold" style="color: var(--text-light);">Bake Time</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-24 md:py-32 relative overflow-hidden" style="background: linear-gradient(180deg, #FFFFFF 0%, #FFF7ED 100%);">
+    
+    <div class="blob" style="width: 450px; height: 450px; background: #F9A8D4; bottom: -200px; right: -150px;"></div>
+    
+    <div class="container relative z-10">
+      <div class="text-center mb-20 max-w-3xl mx-auto">
+        <div class="inline-block px-6 py-2.5 rounded-full text-sm font-black mb-6" style="background: rgba(236, 72, 153, 0.15); color: var(--primary-dark);">
+          SUCCESS STORIES
+        </div>
+        <h2 class="font-display text-4xl md:text-6xl font-black mb-6" style="color: var(--dark);">
+          What Dessert Lovers Say
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+        
+        <!-- Testimonial 1 -->
+        <div class="premium-card">
+          <div class="flex items-center mb-5">
+            <span class="text-yellow-400 text-2xl">★★★★★</span>
+          </div>
+          <p class="mb-7 italic text-lg leading-relaxed" style="color: var(--text-light);">
+            "These desserts are INCREDIBLE! The chocolate cake fooled my entire family. Nobody believed it was sugar-free!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 rounded-full flex items-center justify-center text-white font-black text-xl" style="background: var(--gradient-pink);">
+              JD
+            </div>
+            <div>
+              <p class="font-black text-lg" style="color: var(--text);">Jessica D.</p>
+              <p class="text-sm font-semibold" style="color: var(--text-light);">Keto Baker</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="premium-card">
+          <div class="flex items-center mb-5">
+            <span class="text-yellow-400 text-2xl">★★★★★</span>
+          </div>
+          <p class="mb-7 italic text-lg leading-relaxed" style="color: var(--text-light);">
+            "Finally I can enjoy dessert without guilt! The cupcakes are perfection. My kids request them weekly!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 rounded-full flex items-center justify-center text-white font-black text-xl" style="background: var(--gradient-purple);">
+              LM
+            </div>
+            <div>
+              <p class="font-black text-lg" style="color: var(--text);">Lisa M.</p>
+              <p class="text-sm font-semibold" style="color: var(--text-light);">Mom of 3</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="premium-card">
+          <div class="flex items-center mb-5">
+            <span class="text-yellow-400 text-2xl">★★★★★</span>
+          </div>
+          <p class="mb-7 italic text-lg leading-relaxed" style="color: var(--text-light);">
+            "Game changer! Professional-quality recipes that actually work. My go-to resource for all things sweet and keto."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 rounded-full flex items-center justify-center text-white font-black text-xl" style="background: var(--gradient-peach);">
+              RC
+            </div>
+            <div>
+              <p class="font-black text-lg" style="color: var(--text);">Rachel C.</p>
+              <p class="text-sm font-semibold" style="color: var(--text-light);">Pastry Chef</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-28 md:py-40 relative overflow-hidden" style="background: var(--gradient-sweet);">
+    
+    <div class="blob" style="width: 700px; height: 700px; background: rgba(255, 255, 255, 0.12); top: -350px; right: -250px; animation: float 7s infinite;"></div>
+    <div class="blob" style="width: 600px; height: 600px; background: rgba(255, 255, 255, 0.1); bottom: -300px; left: -200px; animation: float 9s infinite;"></div>
+    
+    <div class="container relative z-10">
+      <div class="max-w-4xl mx-auto text-center text-white">
+        <div class="text-8xl mb-10 animate-float">🍰</div>
+        <h2 class="font-display text-4xl md:text-6xl lg:text-7xl font-black mb-8 leading-tight">
+          Start Creating Magic in Your Kitchen
+        </h2>
+        <p class="text-xl md:text-2xl lg:text-3xl mb-12 leading-relaxed opacity-95 font-medium">
+          Download your free cookbook and discover the joy of guilt-free desserts
+        </p>
+        <a href="#download" class="inline-block bg-white font-black text-xl md:text-2xl px-14 py-6 rounded-2xl transition-all duration-300 transform hover:scale-105" style="color: var(--primary); box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);">
+          🍰 Get My Free Cookbook
+        </a>
+        <p class="mt-8 text-lg md:text-xl opacity-95 font-semibold">
+          ✨ Instant download • No payment required • Forever free
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hidden iframe -->
+  <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+
+  <script>
+    const form = document.getElementById('ebookForm');
+    let submitted = false;
+
+    form.addEventListener('submit', function() {
+      if (!submitted) {
+        submitted = true;
+        
+        // Redirect to thank you page after short delay
+        setTimeout(function() {
+          window.location.href = '/thank-you';
+        }, 500);
+      }
+    });
+
+    // Stagger animations on scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -80px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-up, .animate-down, .animate-left, .animate-right, .animate-scale').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+
+</BaseLayout>

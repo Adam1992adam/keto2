@@ -1,0 +1,554 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="Free Keto Resources - Ebooks, Guides & Printables"
+  description="Download our complete collection of free keto ebooks, beginner guides, meal planners, and printable tools. No credit card required."
+>
+  
+  {/* Hero Section */}
+  <section class="bg-gradient-to-br from-primary-50 via-white to-secondary-50 py-20">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-block bg-secondary-100 text-secondary-700 px-4 py-2 rounded-full text-sm font-bold mb-6">
+          100% FREE • No Credit Card Required
+        </div>
+        <h1 class="text-5xl md:text-6xl font-display font-bold text-gray-900 mb-6">
+          Free Keto Resources Library
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-600 mb-8">
+          Everything you need to start and succeed on keto. Download guides, ebooks, meal planners, and more – all completely free!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* Free Ebooks Section */}
+  <section id="ebooks" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Free Keto Ebooks
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Comprehensive guides packed with recipes, meal plans, and expert advice. Download instantly!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        {/* Ebook 1 - Keto Smoothies & Snacks */}
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          {/* Vertical Book Cover Image */}
+          <div class="relative h-96 overflow-hidden">
+            <img 
+              src="/images/book-cover.jpg" 
+              alt="Keto Smoothies & Snacks Ebook Cover"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            {/* Fallback Placeholder */}
+            <div class="absolute inset-0 bg-gradient-to-br from-pink-200 to-rose-300 flex items-center justify-center" style="display: none;">
+              <div class="text-center p-6">
+                <div class="text-7xl mb-3">🥤</div>
+                <p class="text-white font-bold text-lg bg-pink-600/80 px-4 py-2 rounded-lg">
+                  Add Cover Image
+                </p>
+                <p class="text-pink-900 text-sm mt-2 bg-white/60 px-3 py-1 rounded">
+                  /images/ebooks/keto-smoothies-snacks.jpg
+                </p>
+                <p class="text-pink-800 text-xs mt-1">(600x900px)</p>
+              </div>
+            </div>
+            {/* FREE Badge */}
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold shadow-xl">
+              FREE
+            </div>
+          </div>
+          
+          {/* Card Content */}
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto Smoothies & Snacks
+            </h3>
+            <p class="text-gray-600 mb-4 line-clamp-2">
+              30+ delicious smoothie and snack recipes. Quick, easy, and under 5g net carbs!
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-4">
+              <span>📄 70 pages</span>
+              <span>•</span>
+              <span>⭐ 4.9/5</span>
+            </div>
+            <a href="/keto-smoothies-snacks" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook 2 - Keto Bread Recipes */}
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          {/* Vertical Book Cover Image */}
+          <div class="relative h-96 overflow-hidden">
+            <img 
+              src="/images/keto-bread-cover.jpg" 
+              alt="Keto Bread Recipes Ebook Cover"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            {/* Fallback Placeholder */}
+            <div class="absolute inset-0 bg-gradient-to-br from-amber-200 to-orange-300 flex items-center justify-center" style="display: none;">
+              <div class="text-center p-6">
+                <div class="text-7xl mb-3">🍞</div>
+                <p class="text-white font-bold text-lg bg-amber-600/80 px-4 py-2 rounded-lg">
+                  Add Cover Image
+                </p>
+                <p class="text-amber-900 text-sm mt-2 bg-white/60 px-3 py-1 rounded">
+                  /images/ebooks/keto-bread-recipes.jpg
+                </p>
+                <p class="text-amber-800 text-xs mt-1">(600x900px)</p>
+              </div>
+            </div>
+            {/* FREE Badge */}
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold shadow-xl">
+              FREE
+            </div>
+          </div>
+          
+          {/* Card Content */}
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto Bread Recipes
+            </h3>
+            <p class="text-gray-600 mb-4 line-clamp-2">
+              15 easy bread recipes that actually taste like real bread. Perfect for sandwiches!
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-4">
+              <span>📄 40 pages</span>
+              <span>•</span>
+              <span>⭐ 4.8/5</span>
+            </div>
+            <a href="/keto-bread-recipes" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook 3 - Complete Keto Starter Guide */}
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          {/* Vertical Book Cover Image */}
+          <div class="relative h-96 overflow-hidden">
+            <img 
+              src="/images/ebooks/keto-starter-guide.jpg" 
+              alt="Complete Keto Starter Guide Ebook Cover"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            {/* Fallback Placeholder */}
+            <div class="absolute inset-0 bg-gradient-to-br from-purple-200 to-indigo-300 flex items-center justify-center" style="display: none;">
+              <div class="text-center p-6">
+                <div class="text-7xl mb-3">📚</div>
+                <p class="text-white font-bold text-lg bg-purple-600/80 px-4 py-2 rounded-lg">
+                  Add Cover Image
+                </p>
+                <p class="text-purple-900 text-sm mt-2 bg-white/60 px-3 py-1 rounded">
+                  /images/ebooks/keto-starter-guide.jpg
+                </p>
+                <p class="text-purple-800 text-xs mt-1">(600x900px)</p>
+              </div>
+            </div>
+            {/* FREE Badge */}
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold shadow-xl">
+              FREE
+            </div>
+          </div>
+          
+          {/* Card Content */}
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Complete Keto Starter Guide
+            </h3>
+            <p class="text-gray-600 mb-4 line-clamp-2">
+              80-page comprehensive guide with 7-day meal plan, 50+ recipes, and shopping lists.
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-4">
+              <span>📄 80 pages</span>
+              <span>•</span>
+              <span>⭐ 4.9/5</span>
+            </div>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook 4 - Keto Meal Prep Secrets */}
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          {/* Vertical Book Cover Image */}
+          <div class="relative h-96 overflow-hidden">
+            <img 
+              src="/images/ebooks/keto-meal-prep.jpg" 
+              alt="Keto Meal Prep Secrets Ebook Cover"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            {/* Fallback Placeholder */}
+            <div class="absolute inset-0 bg-gradient-to-br from-green-200 to-emerald-300 flex items-center justify-center" style="display: none;">
+              <div class="text-center p-6">
+                <div class="text-7xl mb-3">🍽️</div>
+                <p class="text-white font-bold text-lg bg-green-600/80 px-4 py-2 rounded-lg">
+                  Add Cover Image
+                </p>
+                <p class="text-green-900 text-sm mt-2 bg-white/60 px-3 py-1 rounded">
+                  /images/ebooks/keto-meal-prep.jpg
+                </p>
+                <p class="text-green-800 text-xs mt-1">(600x900px)</p>
+              </div>
+            </div>
+            {/* FREE Badge */}
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold shadow-xl">
+              FREE
+            </div>
+          </div>
+          
+          {/* Card Content */}
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto Meal Prep Secrets
+            </h3>
+            <p class="text-gray-600 mb-4 line-clamp-2">
+              Master meal prep with batch cooking strategies, storage tips, and weekly templates.
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-4">
+              <span>📄 45 pages</span>
+              <span>•</span>
+              <span>⭐ 4.8/5</span>
+            </div>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook 5 - 30 Keto Desserts */}
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          {/* Vertical Book Cover Image */}
+          <div class="relative h-96 overflow-hidden">
+            <img 
+              src="/images/keto-desserts.jpg" 
+              alt="30 Keto Desserts Ebook Cover"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            {/* Fallback Placeholder */}
+            <div class="absolute inset-0 bg-gradient-to-br from-pink-200 to-fuchsia-300 flex items-center justify-center" style="display: none;">
+              <div class="text-center p-6">
+                <div class="text-7xl mb-3">🍰</div>
+                <p class="text-white font-bold text-lg bg-pink-600/80 px-4 py-2 rounded-lg">
+                  Add Cover Image
+                </p>
+                <p class="text-pink-900 text-sm mt-2 bg-white/60 px-3 py-1 rounded">
+                  /images/keto-desserts.jpg
+                </p>
+                <p class="text-pink-800 text-xs mt-1">(600x900px)</p>
+              </div>
+            </div>
+            {/* FREE Badge */}
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold shadow-xl">
+              FREE
+            </div>
+          </div>
+          
+          {/* Card Content */}
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              30 Keto Desserts
+            </h3>
+            <p class="text-gray-600 mb-4 line-clamp-2">
+              Satisfy your sweet tooth! 30 delicious low-carb dessert recipes, all under 5g net carbs.
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-4">
+              <span>📄 60 pages</span>
+              <span>•</span>
+              <span>⭐ 5.0/5</span>
+            </div>
+            <a href="/keto-desserts" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook 6 - Keto on a Budget */}
+        <div class="group bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-emerald-100">
+          <div class="relative h-72 bg-gradient-to-br from-emerald-200 to-teal-200 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-7xl mb-2">🥗</div>
+                <p class="text-white font-semibold text-sm bg-emerald-600/80 px-4 py-2 rounded-full">
+                  Ebook Cover: 600x900px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">
+              FREE
+            </div>
+          </div>
+          
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto on a Budget
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Eat healthy without breaking the bank. Money-saving tips and affordable recipes.
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
+              <span>📄 35 pages</span>
+              <span>•</span>
+              <span>⭐ 4.7/5</span>
+            </div>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+      </div>
+        <div class="group bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-blue-100">
+          <div class="relative h-72 bg-gradient-to-br from-blue-200 to-cyan-200 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-7xl mb-2">🏃‍♀️</div>
+                <p class="text-white font-semibold text-sm bg-blue-600/80 px-4 py-2 rounded-full">
+                  Ebook Cover: 600x900px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">
+              FREE
+            </div>
+          </div>
+          
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto for Athletes
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Performance nutrition guide for active individuals. Fuel your workouts on keto.
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
+              <span>📄 55 pages</span>
+              <span>•</span>
+              <span>⭐ 4.9/5 (1.1K downloads)</span>
+            </div>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook 6 */}
+        <div class="group bg-gradient-to-br from-fuchsia-50 to-pink-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-fuchsia-100">
+          <div class="relative h-72 bg-gradient-to-br from-fuchsia-200 to-pink-200 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-7xl mb-2">👨‍👩‍👧</div>
+                <p class="text-white font-semibold text-sm bg-fuchsia-600/80 px-4 py-2 rounded-full">
+                  Ebook Cover: 600x900px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">
+              FREE
+            </div>
+          </div>
+          
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Family-Friendly Keto
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Kid-approved recipes the whole family will love. Make keto easy for everyone.
+            </p>
+            <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
+              <span>📄 70 pages</span>
+              <span>•</span>
+              <span>⭐ 4.8/5 (2.1K downloads)</span>
+            </div>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Beginner Guides Section */}
+  <section id="guides" class="py-20 bg-gray-50">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Quick Start Guides
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Short, focused guides to help you master specific aspects of the keto diet.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        {/* Guide Cards */}
+        <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+          <div class="text-4xl mb-3">📊</div>
+          <h3 class="text-xl font-display font-bold text-gray-900 mb-2">
+            Macro Calculator Guide
+          </h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Calculate your perfect macros and track them effectively.
+          </p>
+          <a href="/free-ebook" class="text-primary-600 font-semibold hover:text-primary-700 text-sm inline-flex items-center">
+            Download PDF
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+          <div class="text-4xl mb-3">🛒</div>
+          <h3 class="text-xl font-display font-bold text-gray-900 mb-2">
+            Keto Shopping Guide
+          </h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Complete list of keto-friendly foods to buy and avoid.
+          </p>
+          <a href="/free-ebook" class="text-primary-600 font-semibold hover:text-primary-700 text-sm inline-flex items-center">
+            Download PDF
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+          <div class="text-4xl mb-3">⚡</div>
+          <h3 class="text-xl font-display font-bold text-gray-900 mb-2">
+            Avoiding Keto Flu
+          </h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Prevent and overcome keto flu symptoms naturally.
+          </p>
+          <a href="/free-ebook" class="text-primary-600 font-semibold hover:text-primary-700 text-sm inline-flex items-center">
+            Download PDF
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+          <div class="text-4xl mb-3">🍷</div>
+          <h3 class="text-xl font-display font-bold text-gray-900 mb-2">
+            Dining Out on Keto
+          </h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Restaurant guide with menu tips for every cuisine.
+          </p>
+          <a href="/free-ebook" class="text-primary-600 font-semibold hover:text-primary-700 text-sm inline-flex items-center">
+            Download PDF
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Printables & Tools Section */}
+  <section id="printables" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Printables & Planners
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Beautiful printable trackers, planners, and checklists to keep you organized and on track.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="bg-gradient-to-br from-pink-50 to-rose-50 rounded-xl p-8 shadow-md hover:shadow-lg transition-shadow border border-pink-100">
+          <div class="text-5xl mb-4">📝</div>
+          <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+            Weekly Meal Planner
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Plan your week ahead with our beautiful printable meal planner template.
+          </p>
+          <a href="/free-ebook" class="btn-primary inline-block">
+            Download PDF
+          </a>
+        </div>
+
+        <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-xl p-8 shadow-md hover:shadow-lg transition-shadow border border-purple-100">
+          <div class="text-5xl mb-4">✅</div>
+          <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+            Progress Tracker
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Track weight, measurements, and non-scale victories with our printable tracker.
+          </p>
+          <a href="/free-ebook" class="btn-primary inline-block">
+            Download PDF
+          </a>
+        </div>
+
+        <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl p-8 shadow-md hover:shadow-lg transition-shadow border border-amber-100">
+          <div class="text-5xl mb-4">🛒</div>
+          <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+            Shopping List Template
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Never forget an ingredient with our organized shopping list template.
+          </p>
+          <a href="/free-ebook" class="btn-primary inline-block">
+            Download PDF
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Newsletter CTA */}
+  <section class="py-20 bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 text-white">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-display font-bold mb-6">
+          Want More Free Resources?
+        </h2>
+        <p class="text-xl text-primary-100 mb-10">
+          Join our newsletter and get new free ebooks, guides, and printables delivered to your inbox every month!
+        </p>
+        <form class="max-w-xl mx-auto">
+          <div class="flex flex-col sm:flex-row gap-4">
+            <input 
+              type="email" 
+              placeholder="Enter your email address"
+              class="flex-1 px-6 py-4 rounded-xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-4 focus:ring-white/30 text-lg"
+              required
+            />
+            <button 
+              type="submit"
+              class="bg-secondary-600 hover:bg-secondary-700 text-white font-bold px-8 py-4 rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl whitespace-nowrap text-lg"
+            >
+              Get Free Access
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

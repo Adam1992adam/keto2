@@ -1,0 +1,172 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import RecipeCard from '../../components/RecipeCard.astro';
+import { getCollection } from 'astro:content';
+
+// Get all recipes and sort by date (newest first)
+const allRecipes = await getCollection('recipes');
+const sortedRecipes = allRecipes.sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+// Separate featured recipes
+const featuredRecipes = sortedRecipes.filter(recipe => recipe.data.featured);
+const regularRecipes = sortedRecipes.filter(recipe => !recipe.data.featured);
+
+// Get unique categories
+const categories = [...new Set(allRecipes.map(recipe => recipe.data.category))];
+---
+
+<BaseLayout 
+  title="Keto & Low Carb Recipes - Delicious & Healthy Meals"
+  description="Discover hundreds of delicious keto and low-carb recipes with detailed nutritional information. From breakfast to desserts, we've got you covered."
+>
+  
+  {/* Page Header */}
+  <section class="bg-gradient-to-br from-secondary-50 to-white py-16">
+    <div class="container-custom">
+      <div class="max-w-3xl">
+        <h1 class="text-5xl md:text-6xl font-display font-bold text-gray-900 mb-4">
+          Keto & Low Carb Recipes
+        </h1>
+        <p class="text-xl text-gray-600">
+          Mouth-watering recipes that fit your macros. Every recipe includes detailed nutrition info and easy-to-follow instructions.
+        </p>
+      </div>
+
+      {/* Category Filter */}
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a 
+          href="/recipes" 
+          class="px-4 py-2 bg-secondary-600 text-white rounded-full font-semibold hover:bg-secondary-700 transition-colors"
+        >
+          All Recipes
+        </a>
+        {categories.map(category => (
+          <a 
+            href={`/recipes/${category.toLowerCase()}`}
+            class="px-4 py-2 bg-white text-gray-700 rounded-full font-semibold hover:bg-secondary-50 hover:text-secondary-700 border border-gray-300 transition-colors"
+          >
+            {category}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Featured Recipes */}
+  {featuredRecipes.length > 0 && (
+    <section class="py-12 bg-white">
+      <div class="container-custom">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-display font-bold text-gray-900">
+            Featured Recipes
+          </h2>
+          <div class="flex items-center text-secondary-600">
+            <svg class="w-5 h-5 mr-1" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <span class="text-sm font-semibold">Most Popular</span>
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {featuredRecipes.map((recipe) => (
+            <RecipeCard
+              title={recipe.data.title}
+              description={recipe.data.description}
+              slug={recipe.slug}
+              pubDate={recipe.data.pubDate}
+              image={recipe.data.image}
+              prepTime={recipe.data.prepTime}
+              cookTime={recipe.data.cookTime}
+              difficulty={recipe.data.difficulty}
+              category={recipe.data.category}
+              nutrition={recipe.data.nutrition}
+              tags={recipe.data.tags}
+              featured={recipe.data.featured}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {/* All Recipes */}
+  <section class="py-12 bg-gray-50">
+    <div class="container-custom">
+      <h2 class="text-3xl font-display font-bold text-gray-900 mb-8">
+        All Recipes
+      </h2>
+      
+      {regularRecipes.length > 0 ? (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {regularRecipes.map((recipe) => (
+            <RecipeCard
+              title={recipe.data.title}
+              description={recipe.data.description}
+              slug={recipe.slug}
+              pubDate={recipe.data.pubDate}
+              image={recipe.data.image}
+              prepTime={recipe.data.prepTime}
+              cookTime={recipe.data.cookTime}
+              difficulty={recipe.data.difficulty}
+              category={recipe.data.category}
+              nutrition={recipe.data.nutrition}
+              tags={recipe.data.tags}
+            />
+          ))}
+        </div>
+      ) : (
+        <div class="text-center py-12">
+          <div class="text-6xl mb-4">🍳</div>
+          <p class="text-xl text-gray-600">
+            No recipes yet. Check back soon for delicious keto meals!
+          </p>
+        </div>
+      )}
+    </div>
+  </section>
+
+  {/* Recipe Stats */}
+  <section class="py-16 bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div class="text-4xl font-bold text-primary-600 mb-2">{allRecipes.length}+</div>
+          <div class="text-gray-600">Recipes</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-primary-600 mb-2">{categories.length}</div>
+          <div class="text-gray-600">Categories</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-primary-600 mb-2">100%</div>
+          <div class="text-gray-600">Keto-Friendly</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-primary-600 mb-2">5★</div>
+          <div class="text-gray-600">Rated</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* CTA Section */}
+  <section class="py-16 bg-gradient-to-r from-secondary-600 to-secondary-700">
+    <div class="container-custom">
+      <div class="max-w-3xl mx-auto text-center text-white">
+        <h2 class="text-4xl font-display font-bold mb-4">
+          Need a Complete Meal Plan?
+        </h2>
+        <p class="text-xl mb-8 text-secondary-100">
+          Get our done-for-you weekly keto meal plans with shopping lists and prep guides.
+        </p>
+        <a href="/meal-plans" class="bg-white text-secondary-700 hover:bg-gray-100 font-semibold text-lg px-8 py-4 rounded-lg transition-colors duration-200 inline-block">
+          View Meal Plans
+        </a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

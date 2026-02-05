@@ -1,0 +1,182 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="Thank You! - Your Ebook is On Its Way"
+  description="Thank you for downloading our free keto ebook. Check your email for instant access."
+>
+  
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap');
+    
+    :root {
+      --primary: #D4988D;
+      --primary-dark: #B87D71;
+      --text: #4A4A4A;
+      --text-light: #757575;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    .animate-fade {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 24px;
+      padding: 3rem;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(212, 152, 141, 0.3);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(212, 152, 141, 0.4);
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        padding: 2rem;
+      }
+    }
+  </style>
+
+  <section class="py-20" style="min-height: 80vh; display: flex; align-items: center; background: linear-gradient(to bottom, #FFF5F0 0%, #FFFFFF 100%);">
+    <div class="container">
+      <div class="card text-center animate-fade">
+        
+        <!-- Success Icon -->
+        <div class="text-8xl mb-6 animate-float">
+          ✨
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="font-display text-4xl md:text-5xl font-bold mb-5" style="color: var(--text);">
+          Thank You!
+        </h1>
+
+        <!-- Subheading -->
+        <p class="text-xl md:text-2xl mb-4" style="color: var(--primary);">
+          Your Free Ebook is On Its Way
+        </p>
+
+        <!-- Description -->
+        <p class="text-lg mb-8 leading-relaxed max-w-xl mx-auto" style="color: var(--text-light);">
+          We've sent your ebook to your email. It should arrive within the next few minutes. 
+          Don't forget to check your spam folder!
+        </p>
+
+        <!-- Divider -->
+        <div class="mb-8" style="height: 1px; background: linear-gradient(to right, transparent, #E0E0E0, transparent);"></div>
+
+        <!-- Next Steps -->
+        <div class="mb-10">
+          <h2 class="font-display text-2xl font-bold mb-6" style="color: var(--text);">
+            What's Next?
+          </h2>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl mx-auto mb-8">
+            
+            <div>
+              <div class="text-4xl mb-3">📧</div>
+              <h3 class="font-semibold text-lg mb-2" style="color: var(--text);">
+                Check Email
+              </h3>
+              <p class="text-sm" style="color: var(--text-light);">
+                Your ebook link is waiting in your inbox
+              </p>
+            </div>
+
+            <div>
+              <div class="text-4xl mb-3">📖</div>
+              <h3 class="font-semibold text-lg mb-2" style="color: var(--text);">
+                Start Reading
+              </h3>
+              <p class="text-sm" style="color: var(--text-light);">
+                Discover 30+ delicious recipes
+              </p>
+            </div>
+
+            <div>
+              <div class="text-4xl mb-3">🍳</div>
+              <h3 class="font-semibold text-lg mb-2" style="color: var(--text);">
+                Start Cooking
+              </h3>
+              <p class="text-sm" style="color: var(--text-light);">
+                Try your first recipe today!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="mb-8" style="height: 1px; background: linear-gradient(to right, transparent, #E0E0E0, transparent);"></div>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a href="/recipes" class="btn">
+            Browse More Recipes
+          </a>
+          <a href="/" class="btn" style="background: white; color: var(--primary); border: 2px solid var(--primary); box-shadow: none;">
+            Back to Home
+          </a>
+        </div>
+
+        <!-- Social Proof -->
+        <p class="mt-8 text-sm" style="color: var(--text-light);">
+          🎉 You've joined 15,000+ readers enjoying delicious keto recipes!
+        </p>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

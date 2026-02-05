@@ -1,0 +1,874 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="FREE Keto Bread Recipes - 50+ Delicious Low-Carb Breads"
+  description="Download your free ebook with 50+ amazing keto bread recipes. From fluffy loaves to crispy bagels - all under 3g net carbs!"
+>
+  
+  <style>
+    /* Premium Typography - Distinctive & Elegant */
+    @import url('https://fonts.googleapis.com/css2?family=Righteous&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap');
+    
+    :root {
+      --primary: #F97316;
+      --primary-dark: #EA580C;
+      --secondary: #8B5CF6;
+      --accent: #FCD34D;
+      --dark: #0F172A;
+      --text: #1E293B;
+      --text-light: #64748B;
+      --cream: #FFFBEB;
+      
+      --gradient-warm: linear-gradient(135deg, #F97316 0%, #FB923C 100%);
+      --gradient-purple: linear-gradient(135deg, #8B5CF6 0%, #A78BFA 100%);
+      --gradient-sunset: linear-gradient(135deg, #F97316 0%, #EC4899 100%);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Righteous', cursive;
+      letter-spacing: -0.02em;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Advanced Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInRight {
+      from {
+        opacity: 0;
+        transform: translateX(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes scaleUp {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-15px) rotate(2deg);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: -1000px 0;
+      }
+      100% {
+        background-position: 1000px 0;
+      }
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% {
+        box-shadow: 0 0 20px rgba(249, 115, 22, 0.4);
+      }
+      50% {
+        box-shadow: 0 0 40px rgba(249, 115, 22, 0.6);
+      }
+    }
+
+    .animate-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-left {
+      animation: fadeInLeft 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-right {
+      animation: fadeInRight 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-scale {
+      animation: scaleUp 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* Grain Texture Overlay */
+    .grain-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0.03;
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Premium Card */
+    .premium-card {
+      background: white;
+      border-radius: 24px;
+      padding: 2.5rem;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .premium-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(249, 115, 22, 0.1), transparent);
+      transition: left 0.6s;
+    }
+
+    .premium-card:hover::before {
+      left: 100%;
+    }
+
+    .premium-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Glowing Badge */
+    .glow-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: linear-gradient(135deg, rgba(249, 115, 22, 0.15) 0%, rgba(251, 146, 60, 0.15) 100%);
+      border: 2px solid rgba(249, 115, 22, 0.3);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--primary-dark);
+      backdrop-filter: blur(10px);
+      animation: pulse-glow 2s infinite;
+    }
+
+    /* Form Styling */
+    .form-input {
+      width: 100%;
+      padding: 1.1rem 1.4rem;
+      border: 2px solid #E2E8F0;
+      border-radius: 14px;
+      font-size: 1rem;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      color: var(--text);
+      background: white;
+      transition: all 0.3s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .form-input::placeholder {
+      color: #94A3B8;
+    }
+
+    /* Premium Button */
+    .btn-premium {
+      width: 100%;
+      padding: 1.3rem 2rem;
+      background: var(--gradient-warm);
+      color: white;
+      border: none;
+      border-radius: 14px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 25px rgba(249, 115, 22, 0.35);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-premium::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: left 0.5s;
+    }
+
+    .btn-premium:hover::before {
+      left: 100%;
+    }
+
+    .btn-premium:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(249, 115, 22, 0.45);
+    }
+
+    .btn-premium:active {
+      transform: translateY(-1px);
+    }
+
+    /* Feature Icon Box */
+    .feature-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature-icon::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: inherit;
+      filter: blur(20px);
+      opacity: 0.6;
+      z-index: -1;
+    }
+
+    /* Recipe Card */
+    .recipe-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      transition: all 0.4s ease;
+    }
+
+    .recipe-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Diagonal Section */
+    .diagonal-bg {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .diagonal-bg::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+      transform: skewY(-3deg);
+      transform-origin: top left;
+      z-index: -1;
+    }
+
+    /* Stats Counter */
+    .stat-box {
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: var(--gradient-warm);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Decorative Blob */
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.2;
+      z-index: -1;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1.25rem;
+      }
+      
+      .stat-number {
+        font-size: 2rem;
+      }
+    }
+  </style>
+
+  <!-- Grain Texture -->
+  <div class="grain-overlay"></div>
+
+  <!-- Hero Section - Eye-catching -->
+  <section class="relative py-20 md:py-32 overflow-hidden" style="background: linear-gradient(180deg, #FFF7ED 0%, #FFFFFF 100%);">
+    
+    <!-- Decorative Blobs -->
+    <div class="blob" style="width: 500px; height: 500px; background: #F97316; top: -250px; right: -200px;"></div>
+    <div class="blob" style="width: 400px; height: 400px; background: #8B5CF6; bottom: -200px; left: -150px;"></div>
+    
+    <div class="container relative z-10">
+      <div class="text-center max-w-4xl mx-auto">
+        
+        <!-- Animated Badge -->
+        <div class="mb-8 animate-up">
+          <div class="glow-badge">
+            <span>✨</span>
+            <span>100% FREE • 50+ Recipes • Instant Download</span>
+          </div>
+        </div>
+        
+        <!-- Main Headline -->
+        <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight animate-up" style="animation-delay: 0.1s; color: var(--dark);">
+          Master the Art of<br/>
+          <span style="background: var(--gradient-warm); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+            Keto Bread Baking
+          </span>
+        </h1>
+        
+        <!-- Subheadline -->
+        <p class="text-xl md:text-2xl mb-8 font-medium animate-up" style="animation-delay: 0.2s; color: var(--text-light);">
+          50+ Irresistible Low-Carb Bread Recipes from Fluffy Loaves to Crispy Bagels
+        </p>
+        
+        <!-- Description -->
+        <p class="text-lg mb-12 leading-relaxed max-w-2xl mx-auto animate-up" style="animation-delay: 0.3s; color: var(--text-light);">
+          Finally enjoy bread on keto! Discover foolproof recipes for sandwich bread, dinner rolls, tortillas, and more. All under 3g net carbs per serving.
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-6 max-w-3xl mx-auto mb-12 animate-up" style="animation-delay: 0.4s;">
+          <div class="stat-box">
+            <span class="stat-number">50+</span>
+            <p class="text-sm font-semibold" style="color: var(--text-light);">Tested Recipes</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">3g</span>
+            <p class="text-sm font-semibold" style="color: var(--text-light);">Max Net Carbs</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">20K+</span>
+            <p class="text-sm font-semibold" style="color: var(--text-light);">Downloads</p>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="animate-float" style="animation-delay: 0.5s;">
+          <a href="#download" class="inline-block text-4xl" style="color: var(--primary);">↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section id="download" class="py-16 md:py-24">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
+        
+        <!-- Left: Book Cover -->
+        <div class="animate-left">
+          <div class="relative max-w-md mx-auto">
+            <div class="aspect-[2/3] rounded-3xl shadow-2xl overflow-hidden transform hover:scale-105 transition-transform duration-500">
+              {/* Book Cover Image */}
+              <img 
+                src="/images/keto-bread-cover.jpg" 
+                alt="Keto Bread Recipes Ebook Cover" 
+                class="w-full h-full object-cover"
+              />
+            </div>
+            
+            <!-- FREE Badge -->
+            <div class="absolute -top-4 -right-4 bg-gradient-to-br from-yellow-300 to-yellow-500 text-gray-900 px-7 py-3.5 rounded-full shadow-2xl transform rotate-12 font-bold text-lg animate-float">
+              FREE
+            </div>
+
+            <!-- Star Rating Badge -->
+            <div class="absolute -bottom-4 -left-4 bg-white px-6 py-3 rounded-2xl shadow-xl flex items-center gap-2">
+              <span class="text-yellow-400 text-xl">★★★★★</span>
+              <span class="font-bold" style="color: var(--text);">4.9/5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="animate-right">
+          <div class="premium-card">
+            
+            <!-- Form Header -->
+            <div class="mb-8">
+              <h2 class="font-display text-3xl md:text-4xl font-bold mb-3" style="color: var(--dark);">
+                Download Your Free Copy
+              </h2>
+              <p class="text-lg" style="color: var(--text-light);">
+                Join 20,000+ bakers creating delicious keto breads
+              </p>
+            </div>
+
+            <!-- Form -->
+            <!-- 
+              ⚠️ هام: استبدل YOUR_FORM_ID برابط Google Form الخاص بك
+              
+              الخطوات:
+              1. اذهب إلى Google Form الخاص بك
+              2. اضغط على "Send" ثم اختر تبويب "Link"
+              3. انسخ الـ ID من الرابط (الجزء بين /d/e/ و /viewform)
+              
+              مثال:
+              إذا كان الرابط: https://docs.google.com/forms/d/e/1FAIpQLScMDl_Lw1sLZy.../viewform
+              ضع: 1FAIpQLScMDl_Lw1sLZy... مكان YOUR_FORM_ID
+            -->
+            <form 
+              id="ebookForm"
+              action="https://docs.google.com/forms/d/e/1FAIpQLSfP3QzeXxgpx9Kk04tVPYpynT82eFzJUSEICZBTJIf3t6Vu6Q/formResponse" 
+              method="POST"
+              target="hidden_iframe"
+              class="space-y-5"
+            >
+              <!-- First Name -->
+              <div>
+                <label for="firstName" class="block text-sm font-bold mb-2.5" style="color: var(--text);">
+                  First Name
+                </label>
+                <input 
+                  type="text" 
+                  id="firstName"
+                  name="entry.874418215"
+                  required
+                  class="form-input"
+                  placeholder="Emma"
+                />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="email" class="block text-sm font-bold mb-2.5" style="color: var(--text);">
+                  Email Address
+                </label>
+                <input 
+                  type="email" 
+                  id="email"
+                  name="entry.1830115424"
+                  required
+                  class="form-input"
+                  placeholder="emma@example.com"
+                />
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn-premium">
+                📥 Download Free Ebook Now
+              </button>
+
+              <!-- Privacy Note -->
+              <p class="text-xs text-center leading-relaxed" style="color: var(--text-light);">
+                🔒 100% Privacy Protected. No spam, ever. Unsubscribe anytime.
+              </p>
+            </form>
+
+            <!-- Trust Badges -->
+            <div class="mt-8 flex items-center justify-center gap-6 text-sm flex-wrap">
+              <div class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                <span class="font-semibold" style="color: var(--text);">Instant Access</span>
+              </div>
+              <span style="color: var(--text-light);">•</span>
+              <div class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-blue-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                  <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                </svg>
+                <span class="font-semibold" style="color: var(--text);">Email Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Inside - Diagonal Section -->
+  <section class="diagonal-bg py-20 md:py-28">
+    <div class="container">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="inline-block px-5 py-2 rounded-full text-sm font-bold mb-5" style="background: rgba(249, 115, 22, 0.15); color: var(--primary-dark);">
+          What's Inside
+        </div>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-5" style="color: var(--dark);">
+          Everything You Need to Bake Perfect Keto Bread
+        </h2>
+        <p class="text-xl" style="color: var(--text-light);">
+          Over 100 pages of recipes, techniques, and pro tips for bread that actually tastes like bread
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        
+        <!-- Feature 1 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%);">
+            🍞
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--text);">
+            Basic Breads
+          </h3>
+          <p style="color: var(--text-light);">
+            Master sandwich loaves, dinner rolls, and classic white bread. Perfect texture every time.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);">
+            🥯
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--text);">
+            Bagels & Donuts
+          </h3>
+          <p style="color: var(--text-light);">
+            Crispy on the outside, chewy inside. Plus keto donuts that taste like the real thing.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%);">
+            🌮
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--text);">
+            Tortillas & Wraps
+          </h3>
+          <p style="color: var(--text-light);">
+            Flexible, foldable tortillas for tacos and wraps. Zero cracking, all flavor.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #EC4899 0%, #DB2777 100%);">
+            🥐
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--text);">
+            Specialty Breads
+          </h3>
+          <p style="color: var(--text-light);">
+            Croissants, focaccia, naan, and pita. Impress everyone at dinner.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #10B981 0%, #059669 100%);">
+            📊
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--text);">
+            Complete Nutrition
+          </h3>
+          <p style="color: var(--text-light);">
+            Every recipe includes detailed macros, serving sizes, and storage tips.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="premium-card text-center">
+          <div class="feature-icon mx-auto" style="background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);">
+            💡
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3" style="color: var(--text);">
+            Pro Techniques
+          </h3>
+          <p style="color: var(--text-light);">
+            Troubleshooting guides, ingredient swaps, and secrets from expert bakers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipe Preview -->
+  <section class="py-20 md:py-28">
+    <div class="container">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="inline-block px-5 py-2 rounded-full text-sm font-bold mb-5" style="background: rgba(139, 92, 246, 0.15); color: var(--secondary);">
+          Featured Recipes
+        </div>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-5" style="color: var(--dark);">
+          Reader Favorites
+        </h2>
+        <p class="text-xl" style="color: var(--text-light);">
+          The most-loved recipes from our community of keto bakers
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+        
+        <!-- Recipe 1 -->
+        <div class="recipe-card">
+          <div class="p-8" style="background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);">
+            <div class="text-6xl mb-4">🍞</div>
+            <h3 class="font-display text-3xl font-bold mb-3" style="color: var(--text);">
+              Classic White Loaf
+            </h3>
+            <p class="mb-6 text-lg" style="color: var(--text-light);">
+              Soft, fluffy, perfect for sandwiches. You won't believe it's keto!
+            </p>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-white/80 rounded-xl p-3 text-center">
+                <p class="text-2xl font-bold" style="color: #F59E0B;">2g</p>
+                <p class="text-xs mt-1" style="color: var(--text-light);">Net Carbs</p>
+              </div>
+              <div class="bg-white/80 rounded-xl p-3 text-center">
+                <p class="text-2xl font-bold" style="color: #F59E0B;">8g</p>
+                <p class="text-xs mt-1" style="color: var(--text-light);">Protein</p>
+              </div>
+              <div class="bg-white/80 rounded-xl p-3 text-center">
+                <p class="text-2xl font-bold" style="color: #F59E0B;">45min</p>
+                <p class="text-xs mt-1" style="color: var(--text-light);">Bake Time</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="recipe-card">
+          <div class="p-8" style="background: linear-gradient(135deg, #DDD6FE 0%, #C4B5FD 100%);">
+            <div class="text-6xl mb-4">🥯</div>
+            <h3 class="font-display text-3xl font-bold mb-3" style="color: var(--text);">
+              Everything Bagels
+            </h3>
+            <p class="mb-6 text-lg" style="color: var(--text-light);">
+              Crispy crust, chewy center, loaded with seeds and seasonings
+            </p>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-white/80 rounded-xl p-3 text-center">
+                <p class="text-2xl font-bold" style="color: #8B5CF6;">3g</p>
+                <p class="text-xs mt-1" style="color: var(--text-light);">Net Carbs</p>
+              </div>
+              <div class="bg-white/80 rounded-xl p-3 text-center">
+                <p class="text-2xl font-bold" style="color: #8B5CF6;">10g</p>
+                <p class="text-xs mt-1" style="color: var(--text-light);">Protein</p>
+              </div>
+              <div class="bg-white/80 rounded-xl p-3 text-center">
+                <p class="text-2xl font-bold" style="color: #8B5CF6;">30min</p>
+                <p class="text-xs mt-1" style="color: var(--text-light);">Bake Time</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20" style="background: linear-gradient(180deg, #FFFFFF 0%, #FFF7ED 100%);">
+    <div class="container">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="inline-block px-5 py-2 rounded-full text-sm font-bold mb-5" style="background: rgba(249, 115, 22, 0.15); color: var(--primary-dark);">
+          Success Stories
+        </div>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-5" style="color: var(--dark);">
+          What Bakers Are Saying
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        
+        <!-- Testimonial 1 -->
+        <div class="premium-card">
+          <div class="flex items-center mb-4">
+            <span class="text-yellow-400 text-xl">★★★★★</span>
+          </div>
+          <p class="mb-6 italic text-lg leading-relaxed" style="color: var(--text-light);">
+            "Finally, bread that doesn't taste like cardboard! The white loaf recipe is absolutely perfect."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full flex items-center justify-center text-white font-bold text-lg" style="background: var(--gradient-warm);">
+              SM
+            </div>
+            <div>
+              <p class="font-bold text-lg" style="color: var(--text);">Sarah M.</p>
+              <p class="text-sm" style="color: var(--text-light);">Home Baker</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="premium-card">
+          <div class="flex items-center mb-4">
+            <span class="text-yellow-400 text-xl">★★★★★</span>
+          </div>
+          <p class="mb-6 italic text-lg leading-relaxed" style="color: var(--text-light);">
+            "My family can't tell the difference! The bagels are crispy and delicious. Game changer!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full flex items-center justify-center text-white font-bold text-lg" style="background: var(--gradient-purple);">
+              JK
+            </div>
+            <div>
+              <p class="font-bold text-lg" style="color: var(--text);">James K.</p>
+              <p class="text-sm" style="color: var(--text-light);">Keto Coach</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="premium-card">
+          <div class="flex items-center mb-4">
+            <span class="text-yellow-400 text-xl">★★★★★</span>
+          </div>
+          <p class="mb-6 italic text-lg leading-relaxed" style="color: var(--text-light);">
+            "Best keto bread recipes I've tried. Clear instructions, perfect results every single time!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full flex items-center justify-center text-white font-bold text-lg" style="background: var(--gradient-sunset);">
+              MT
+            </div>
+            <div>
+              <p class="font-bold text-lg" style="color: var(--text);">Maria T.</p>
+              <p class="text-sm" style="color: var(--text-light);">Food Blogger</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-24 md:py-32 relative overflow-hidden" style="background: var(--gradient-warm);">
+    
+    <div class="blob" style="width: 600px; height: 600px; background: rgba(255, 255, 255, 0.1); top: -300px; right: -200px; animation: float 6s infinite;"></div>
+    <div class="blob" style="width: 500px; height: 500px; background: rgba(255, 255, 255, 0.1); bottom: -250px; left: -150px; animation: float 8s infinite;"></div>
+    
+    <div class="container relative z-10">
+      <div class="max-w-3xl mx-auto text-center text-white">
+        <div class="text-7xl mb-8 animate-float">🍞</div>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">
+          Ready to Bake Amazing Keto Bread?
+        </h2>
+        <p class="text-xl md:text-2xl mb-10 leading-relaxed opacity-95">
+          Download your free ebook and start enjoying fresh, homemade bread today
+        </p>
+        <a href="#download" class="inline-block bg-white text-orange-600 font-bold text-xl px-12 py-5 rounded-2xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105" style="box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);">
+          📥 Get My Free Ebook Now
+        </a>
+        <p class="mt-6 text-lg opacity-90">
+          ✨ Instant access • No credit card • 100% free forever
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hidden iframe -->
+  <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+
+  <script>
+    const form = document.getElementById('ebookForm');
+    let submitted = false;
+
+    form.addEventListener('submit', function() {
+      if (!submitted) {
+        submitted = true;
+        
+        // Redirect to thank you page after short delay
+        setTimeout(function() {
+          window.location.href = '/thank-you';
+        }, 500);
+      }
+    });
+
+    // Stagger animations on scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-up, .animate-left, .animate-right, .animate-scale').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+
+</BaseLayout>

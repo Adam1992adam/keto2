@@ -1,0 +1,566 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="KetoLife - Your Ultimate Keto & Low Carb Resource"
+  description="Discover delicious keto recipes, expert articles, meal plans, and free resources for your low-carb journey."
+>
+  
+  {/* Hero Section - Premium & Elegant */}
+  <section class="relative bg-gradient-to-br from-primary-50 via-white to-secondary-50 py-24 overflow-hidden">
+    {/* Decorative elements */}
+    <div class="absolute top-0 right-0 w-96 h-96 bg-primary-200/30 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-200/30 rounded-full blur-3xl"></div>
+    
+    <div class="container-custom relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        {/* Left: Content */}
+        <div>
+          <div class="inline-block bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            ✨ Your Trusted Keto Partner
+          </div>
+          
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-gray-900 mb-6 leading-tight">
+            Transform Your Life with
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-600">
+              Delicious Keto
+            </span>
+          </h1>
+          
+          <p class="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
+            Free recipes, meal plans, and expert guidance to help you thrive on your keto journey. Join thousands of women achieving their health goals.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 mb-8">
+            <a href="#free-resources" class="btn-primary text-lg px-8 py-4 text-center">
+              Get Free Resources
+            </a>
+            <a href="/recipes" class="bg-white hover:bg-gray-50 text-primary-700 font-semibold text-lg px-8 py-4 rounded-lg border-2 border-primary-200 transition-all duration-200 inline-block text-center shadow-sm hover:shadow-md">
+              Browse Recipes
+            </a>
+          </div>
+
+          {/* Trust indicators */}
+          <div class="flex flex-wrap items-center gap-6 text-sm text-gray-600">
+            <div class="flex items-center">
+              <svg class="w-5 h-5 text-yellow-400 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+              <span class="font-semibold">10,000+ Success Stories</span>
+            </div>
+            <div class="flex items-center">
+              <svg class="w-5 h-5 text-primary-600 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+              </svg>
+              <span class="font-semibold">100% Free Resources</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Right: Hero Image Placeholder */}
+        <div class="relative">
+          <div class="bg-gradient-to-br from-primary-100 to-secondary-100 rounded-3xl p-8 shadow-2xl">
+            <div class="bg-white rounded-2xl p-8 text-center">
+              <div class="text-8xl mb-4">🥑</div>
+              <p class="text-gray-500 text-lg font-semibold">Your Hero Image Here</p>
+              <p class="text-gray-400 text-sm mt-2">Recommended: 800x800px</p>
+              <p class="text-gray-400 text-xs mt-1">Professional food photography or lifestyle image</p>
+            </div>
+          </div>
+          {/* Decorative floating elements */}
+          <div class="absolute -top-6 -right-6 bg-secondary-400 text-white rounded-full w-24 h-24 flex items-center justify-center font-bold shadow-lg">
+            <div class="text-center">
+              <div class="text-2xl">500+</div>
+              <div class="text-xs">Recipes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Free Ebooks Section - Premium Showcase */}
+  <section id="free-resources" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Free Keto Guides & Resources
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Download our professionally designed guides to jumpstart your keto journey. No credit card required.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        {/* Ebook Card 1 */}
+        <div class="group bg-gradient-to-br from-pink-50 to-rose-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-pink-100">
+          {/* Image placeholder */}
+          <div class="relative h-64 bg-gradient-to-br from-pink-200 to-rose-200 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-6xl mb-2">📚</div>
+                <p class="text-white font-semibold text-sm bg-pink-600/80 px-4 py-2 rounded-full">
+                  Ebook Cover Image
+                </p>
+                <p class="text-pink-900 text-xs mt-2">600x800px</p>
+              </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-secondary-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+              FREE
+            </div>
+          </div>
+          
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Complete Keto Starter Guide
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Everything you need to begin: 7-day meal plan, shopping lists, and 50+ recipes.
+            </p>
+            <ul class="space-y-2 mb-6 text-sm">
+              <li class="flex items-center text-gray-700">
+                <svg class="w-4 h-4 mr-2 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                80 pages of expert content
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-4 h-4 mr-2 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Beginner-friendly recipes
+              </li>
+            </ul>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook Card 2 */}
+        <div class="group bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-purple-100">
+          <div class="relative h-64 bg-gradient-to-br from-purple-200 to-indigo-200 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-6xl mb-2">🍽️</div>
+                <p class="text-white font-semibold text-sm bg-purple-600/80 px-4 py-2 rounded-full">
+                  Ebook Cover Image
+                </p>
+                <p class="text-purple-900 text-xs mt-2">600x800px</p>
+              </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-secondary-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+              FREE
+            </div>
+          </div>
+          
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto Meal Prep Secrets
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Save time and stay on track with our proven meal prep strategies and batch cooking tips.
+            </p>
+            <ul class="space-y-2 mb-6 text-sm">
+              <li class="flex items-center text-gray-700">
+                <svg class="w-4 h-4 mr-2 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Weekly prep templates
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-4 h-4 mr-2 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Storage & freezing guides
+              </li>
+            </ul>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+
+        {/* Ebook Card 3 */}
+        <div class="group bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-amber-100">
+          <div class="relative h-64 bg-gradient-to-br from-amber-200 to-orange-200 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-6xl mb-2">🍰</div>
+                <p class="text-white font-semibold text-sm bg-amber-600/80 px-4 py-2 rounded-full">
+                  Ebook Cover Image
+                </p>
+                <p class="text-amber-900 text-xs mt-2">600x800px</p>
+              </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-secondary-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+              FREE
+            </div>
+          </div>
+          
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors">
+              Keto Desserts Collection
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Satisfy your sweet tooth without breaking ketosis. 30 delicious low-carb desserts.
+            </p>
+            <ul class="space-y-2 mb-6 text-sm">
+              <li class="flex items-center text-gray-700">
+                <svg class="w-4 h-4 mr-2 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                30 guilt-free desserts
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-4 h-4 mr-2 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                All under 5g net carbs
+              </li>
+            </ul>
+            <a href="/free-ebook" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg">
+              Download Free
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* View All CTA */}
+      <div class="text-center mt-12">
+        <a href="/free-resources" class="inline-flex items-center text-primary-700 font-semibold hover:text-primary-800 transition-colors">
+          View All Free Resources
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {/* Featured Content - Premium Plans */}
+  <section class="py-20 bg-gradient-to-br from-gray-50 to-primary-50">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Premium Meal Plans & Programs
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Take your keto journey to the next level with our expertly crafted meal plans and coaching programs.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        
+        {/* Plan 1 */}
+        <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          <div class="relative h-56 bg-gradient-to-br from-rose-200 to-pink-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">📅</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Plan Image: 800x600px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+              Most Popular
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-3xl font-display font-bold text-gray-900 mb-3">
+              30-Day Keto Reset
+            </h3>
+            <p class="text-gray-600 mb-6 text-lg">
+              Complete transformation program with daily meal plans, workouts, and personal support.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-5xl font-bold text-primary-700">$47</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-4 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg text-lg">
+              Get Started Now
+            </a>
+          </div>
+        </div>
+
+        {/* Plan 2 */}
+        <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          <div class="relative h-56 bg-gradient-to-br from-purple-200 to-indigo-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">👩‍🍳</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Plan Image: 800x600px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 bg-gradient-to-r from-secondary-600 to-secondary-700 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+              Best Value
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-3xl font-display font-bold text-gray-900 mb-3">
+              VIP Coaching Program
+            </h3>
+            <p class="text-gray-600 mb-6 text-lg">
+              3 months of personalized coaching, custom meal plans, and exclusive community access.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-5xl font-bold text-primary-700">$197</span>
+              <span class="text-gray-500 ml-2">/3 months</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center bg-gradient-to-r from-secondary-600 to-secondary-700 hover:from-secondary-700 hover:to-secondary-800 text-white font-bold py-4 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg text-lg">
+              Join VIP Program
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Recipe Categories - Visual Showcase */}
+  <section class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Explore Delicious Recipes
+        </h2>
+        <p class="text-xl text-gray-600">
+          From breakfast to desserts, find your new favorite keto meals
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+        
+        {/* Category Cards - Image Placeholders */}
+        <a href="/recipes/breakfast" class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg hover:shadow-xl transition-all duration-300">
+          <div class="absolute inset-0 bg-gradient-to-br from-amber-200 to-orange-300 flex items-center justify-center">
+            <div class="text-center text-white">
+              <div class="text-5xl mb-2">🍳</div>
+              <p class="text-sm font-semibold bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">
+                Category Image
+              </p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-4">
+            <h3 class="text-white font-display font-bold text-xl group-hover:scale-105 transition-transform">
+              Breakfast
+            </h3>
+          </div>
+        </a>
+
+        <a href="/recipes/lunch" class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg hover:shadow-xl transition-all duration-300">
+          <div class="absolute inset-0 bg-gradient-to-br from-green-200 to-emerald-300 flex items-center justify-center">
+            <div class="text-center text-white">
+              <div class="text-5xl mb-2">🥗</div>
+              <p class="text-sm font-semibold bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">
+                Category Image
+              </p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-4">
+            <h3 class="text-white font-display font-bold text-xl group-hover:scale-105 transition-transform">
+              Lunch
+            </h3>
+          </div>
+        </a>
+
+        <a href="/recipes/dinner" class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg hover:shadow-xl transition-all duration-300">
+          <div class="absolute inset-0 bg-gradient-to-br from-red-200 to-rose-300 flex items-center justify-center">
+            <div class="text-center text-white">
+              <div class="text-5xl mb-2">🍖</div>
+              <p class="text-sm font-semibold bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">
+                Category Image
+              </p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-4">
+            <h3 class="text-white font-display font-bold text-xl group-hover:scale-105 transition-transform">
+              Dinner
+            </h3>
+          </div>
+        </a>
+
+        <a href="/recipes/snack" class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg hover:shadow-xl transition-all duration-300">
+          <div class="absolute inset-0 bg-gradient-to-br from-blue-200 to-cyan-300 flex items-center justify-center">
+            <div class="text-center text-white">
+              <div class="text-5xl mb-2">🧀</div>
+              <p class="text-sm font-semibold bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">
+                Category Image
+              </p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-4">
+            <h3 class="text-white font-display font-bold text-xl group-hover:scale-105 transition-transform">
+              Snacks
+            </h3>
+          </div>
+        </a>
+
+        <a href="/recipes/dessert" class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg hover:shadow-xl transition-all duration-300">
+          <div class="absolute inset-0 bg-gradient-to-br from-pink-200 to-purple-300 flex items-center justify-center">
+            <div class="text-center text-white">
+              <div class="text-5xl mb-2">🍰</div>
+              <p class="text-sm font-semibold bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full">
+                Category Image
+              </p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-4">
+            <h3 class="text-white font-display font-bold text-xl group-hover:scale-105 transition-transform">
+              Desserts
+            </h3>
+          </div>
+        </a>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="/recipes" class="btn-primary text-lg px-8 py-4 inline-block">
+          Browse All Recipes
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {/* Newsletter - Elegant Signup */}
+  <section class="py-20 bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 relative overflow-hidden">
+    {/* Decorative elements */}
+    <div class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+    
+    <div class="container-custom relative z-10">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-block bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
+          Join Our Community
+        </div>
+        
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">
+          Get Weekly Keto Tips & Recipes
+        </h2>
+        
+        <p class="text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
+          Join 10,000+ women receiving exclusive recipes, meal plans, and keto success strategies every week.
+        </p>
+
+        <form class="max-w-xl mx-auto">
+          <div class="flex flex-col sm:flex-row gap-4">
+            <input 
+              type="email" 
+              placeholder="Enter your email address"
+              class="flex-1 px-6 py-4 rounded-xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-4 focus:ring-white/30 text-lg"
+              required
+            />
+            <button 
+              type="submit"
+              class="bg-secondary-600 hover:bg-secondary-700 text-white font-bold px-8 py-4 rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl whitespace-nowrap text-lg"
+            >
+              Subscribe Free
+            </button>
+          </div>
+          <p class="text-primary-100 text-sm mt-4">
+            ✨ No spam. Unsubscribe anytime. Your email is safe with us.
+          </p>
+        </form>
+
+        {/* Trust badges */}
+        <div class="flex flex-wrap justify-center items-center gap-8 mt-12 text-white/80">
+          <div class="flex items-center">
+            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+            </svg>
+            <span class="text-sm">Privacy Protected</span>
+          </div>
+          <div class="flex items-center">
+            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+              <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+            </svg>
+            <span class="text-sm">Weekly Updates</span>
+          </div>
+          <div class="flex items-center">
+            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <span class="text-sm">10K+ Subscribers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Social Proof - Testimonials */}
+  <section class="py-20 bg-gray-50">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Success Stories
+        </h2>
+        <p class="text-xl text-gray-600">
+          Real results from real women in our keto community
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        
+        <div class="bg-white rounded-2xl p-8 shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="text-yellow-400 flex text-xl">★★★★★</div>
+          </div>
+          <p class="text-gray-700 mb-6 italic">
+            "Lost 25 pounds in 3 months following the meal plans. The recipes are so delicious, I don't even feel like I'm on a diet!"
+          </p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-gradient-to-br from-pink-400 to-rose-400 rounded-full flex items-center justify-center text-white font-bold">
+              SM
+            </div>
+            <div class="ml-4">
+              <p class="font-semibold text-gray-900">Sarah M.</p>
+              <p class="text-sm text-gray-500">Lost 25 lbs</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="text-yellow-400 flex text-xl">★★★★★</div>
+          </div>
+          <p class="text-gray-700 mb-6 italic">
+            "The free guides were a game-changer! So much valuable information. I finally understand how to make keto work for my lifestyle."
+          </p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-indigo-400 rounded-full flex items-center justify-center text-white font-bold">
+              JL
+            </div>
+            <div class="ml-4">
+              <p class="font-semibold text-gray-900">Jennifer L.</p>
+              <p class="text-sm text-gray-500">3 months on keto</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="text-yellow-400 flex text-xl">★★★★★</div>
+          </div>
+          <p class="text-gray-700 mb-6 italic">
+            "The VIP coaching program transformed my relationship with food. Best investment I've made in my health!"
+          </p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-gradient-to-br from-amber-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold">
+              MT
+            </div>
+            <div class="ml-4">
+              <p class="font-semibold text-gray-900">Michelle T.</p>
+              <p class="text-sm text-gray-500">VIP Member</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

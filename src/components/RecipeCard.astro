@@ -1,0 +1,141 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  slug: string;
+  pubDate: Date;
+  image?: string;
+  prepTime: string;
+  cookTime: string;
+  difficulty: 'Easy' | 'Medium' | 'Hard';
+  category: string;
+  nutrition: {
+    calories: number;
+    protein: number;
+    carbs: number;
+    fat: number;
+  };
+  tags: string[];
+  featured?: boolean;
+}
+
+const { 
+  title, 
+  description, 
+  slug, 
+  pubDate, 
+  image, 
+  prepTime, 
+  cookTime, 
+  difficulty, 
+  category,
+  nutrition,
+  tags,
+  featured 
+} = Astro.props;
+
+const difficultyColors = {
+  Easy: 'bg-green-100 text-green-700',
+  Medium: 'bg-yellow-100 text-yellow-700',
+  Hard: 'bg-red-100 text-red-700'
+};
+---
+
+<article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group">
+  <a href={`/recipes/${slug}`} class="block">
+    {/* Image */}
+    <div class="relative h-56 bg-gradient-to-br from-secondary-100 to-secondary-200 overflow-hidden">
+      {image ? (
+        <img 
+          src={image} 
+          alt={title}
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+        />
+      ) : (
+        <div class="w-full h-full flex items-center justify-center text-6xl">
+          🍳
+        </div>
+      )}
+      
+      <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+        {featured && (
+          <div class="bg-secondary-500 text-white px-3 py-1 rounded-full text-xs font-semibold">
+            Featured
+          </div>
+        )}
+        <div class={`ml-auto px-3 py-1 rounded-full text-xs font-semibold ${difficultyColors[difficulty]}`}>
+          {difficulty}
+        </div>
+      </div>
+
+      {/* Quick Stats Overlay */}
+      <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+        <div class="flex items-center gap-4 text-white text-sm">
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            {prepTime}
+          </span>
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+            </svg>
+            {cookTime}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    {/* Content */}
+    <div class="p-6">
+      {/* Category Badge */}
+      <div class="mb-3">
+        <span class="inline-block bg-secondary-100 text-secondary-700 px-3 py-1 rounded-full text-xs font-semibold">
+          {category}
+        </span>
+      </div>
+
+      {/* Title */}
+      <h3 class="text-xl font-display font-bold text-gray-900 mb-2 group-hover:text-secondary-600 transition-colors">
+        {title}
+      </h3>
+
+      {/* Description */}
+      <p class="text-gray-600 mb-4 line-clamp-2">
+        {description}
+      </p>
+
+      {/* Nutrition Stats */}
+      {nutrition && (
+        <div class="grid grid-cols-4 gap-2 pt-4 border-t border-gray-100">
+          <div class="text-center">
+            <div class="text-lg font-bold text-primary-600">{nutrition.calories}</div>
+            <div class="text-xs text-gray-500">Calories</div>
+          </div>
+          <div class="text-center">
+            <div class="text-lg font-bold text-primary-600">{nutrition.protein}g</div>
+            <div class="text-xs text-gray-500">Protein</div>
+          </div>
+          <div class="text-center">
+            <div class="text-lg font-bold text-primary-600">{nutrition.carbs}g</div>
+            <div class="text-xs text-gray-500">Carbs</div>
+          </div>
+          <div class="text-center">
+            <div class="text-lg font-bold text-primary-600">{nutrition.fat}g</div>
+            <div class="text-xs text-gray-500">Fat</div>
+          </div>
+        </div>
+      )}
+    </div>
+  </a>
+</article>
+
+<style>
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+</style>

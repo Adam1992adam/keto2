@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+
+// Get all articles and sort by date (newest first)
+const allArticles = await getCollection('articles');
+const sortedArticles = allArticles.sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+// Separate featured articles
+const featuredArticles = sortedArticles.filter(article => article.data.featured);
+const regularArticles = sortedArticles.filter(article => !article.data.featured);
+---
+
+<BaseLayout 
+  title="Keto & Low Carb Articles - Expert Tips & Guides"
+  description="Explore our comprehensive collection of keto and low-carb articles. Learn the science, get practical tips, and master your ketogenic lifestyle."
+>
+  
+  {/* Page Header */}
+  <section class="bg-gradient-to-br from-primary-50 to-white py-16">
+    <div class="container-custom">
+      <div class="max-w-3xl">
+        <h1 class="text-5xl md:text-6xl font-display font-bold text-gray-900 mb-4">
+          Keto & Low Carb Articles
+        </h1>
+        <p class="text-xl text-gray-600">
+          Expert guides, scientific insights, and practical tips to help you succeed on your keto journey.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* Featured Articles */}
+  {featuredArticles.length > 0 && (
+    <section class="py-12 bg-white">
+      <div class="container-custom">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-display font-bold text-gray-900">
+            Featured Articles
+          </h2>
+          <div class="flex items-center text-secondary-600">
+            <svg class="w-5 h-5 mr-1" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <span class="text-sm font-semibold">Must Read</span>
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {featuredArticles.map((article) => (
+            <ArticleCard
+              title={article.data.title}
+              description={article.data.description}
+              slug={article.slug}
+              pubDate={article.data.pubDate}
+              author={article.data.author}
+              image={article.data.image}
+              tags={article.data.tags}
+              featured={article.data.featured}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {/* All Articles */}
+  <section class="py-12 bg-gray-50">
+    <div class="container-custom">
+      <h2 class="text-3xl font-display font-bold text-gray-900 mb-8">
+        All Articles
+      </h2>
+      
+      {regularArticles.length > 0 ? (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {regularArticles.map((article) => (
+            <ArticleCard
+              title={article.data.title}
+              description={article.data.description}
+              slug={article.slug}
+              pubDate={article.data.pubDate}
+              author={article.data.author}
+              image={article.data.image}
+              tags={article.data.tags}
+            />
+          ))}
+        </div>
+      ) : (
+        <div class="text-center py-12">
+          <div class="text-6xl mb-4">📖</div>
+          <p class="text-xl text-gray-600">
+            No articles yet. Check back soon for expert keto content!
+          </p>
+        </div>
+      )}
+    </div>
+  </section>
+
+  {/* CTA Section */}
+  <section class="py-16 bg-gradient-to-r from-primary-600 to-primary-700">
+    <div class="container-custom">
+      <div class="max-w-3xl mx-auto text-center text-white">
+        <h2 class="text-4xl font-display font-bold mb-4">
+          Want More Keto Knowledge?
+        </h2>
+        <p class="text-xl mb-8 text-primary-100">
+          Get our free beginner's guide packed with everything you need to start keto successfully.
+        </p>
+        <a href="/free-ebook" class="bg-white text-primary-700 hover:bg-gray-100 font-semibold text-lg px-8 py-4 rounded-lg transition-colors duration-200 inline-block">
+          Download Free Guide
+        </a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

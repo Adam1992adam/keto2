@@ -1,0 +1,378 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="Keto Plans & Programs - Transform Your Health"
+  description="Explore our complete collection of keto meal plans, coaching programs, and transformation challenges designed to help you succeed."
+>
+  
+  {/* Hero Section */}
+  <section class="bg-gradient-to-br from-primary-50 via-white to-secondary-50 py-20">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-5xl md:text-6xl font-display font-bold text-gray-900 mb-6">
+          Your Path to <span class="text-primary-600">Keto Success</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-600 mb-8">
+          Choose the perfect plan for your goals. From meal plans to personalized coaching, we have everything you need to thrive.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* Meal Plans Section */}
+  <section id="meal-plans" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Keto Meal Plans
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Done-for-you weekly meal plans with recipes, shopping lists, and macro tracking. No more guesswork!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        {/* Meal Plan 1 */}
+        <div class="bg-gradient-to-br from-pink-50 to-rose-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-pink-100">
+          <div class="relative h-56 bg-gradient-to-br from-pink-200 to-rose-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">📅</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Plan Image: 800x600px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 bg-primary-600 text-white px-4 py-2 rounded-full text-sm font-bold">
+              Beginner Friendly
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+              7-Day Keto Starter
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Perfect for beginners. Simple recipes, complete shopping list, and daily macro breakdown.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-bold text-primary-700">$19</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center btn-primary py-3">
+              Get This Plan
+            </a>
+          </div>
+        </div>
+
+        {/* Meal Plan 2 */}
+        <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-purple-100">
+          <div class="relative h-56 bg-gradient-to-br from-purple-200 to-indigo-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">🍽️</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Plan Image: 800x600px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 bg-secondary-600 text-white px-4 py-2 rounded-full text-sm font-bold">
+              Most Popular
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+              30-Day Meal Plan Bundle
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Full month of variety! 90+ recipes, meal prep guides, and weekly shopping lists.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-bold text-primary-700">$47</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center btn-primary py-3">
+              Get This Plan
+            </a>
+          </div>
+        </div>
+
+        {/* Meal Plan 3 */}
+        <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-amber-100">
+          <div class="relative h-56 bg-gradient-to-br from-amber-200 to-orange-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">👨‍👩‍👧‍👦</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Plan Image: 800x600px
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+              Family Keto Plan
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Kid-approved recipes the whole family will love. Scales for 4-6 people.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-bold text-primary-700">$39</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center btn-primary py-3">
+              Get This Plan
+            </a>
+          </div>
+        </div>
+
+        {/* Add more meal plan cards as needed */}
+      </div>
+    </div>
+  </section>
+
+  {/* Coaching Programs Section */}
+  <section id="coaching" class="py-20 bg-gray-50">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          Coaching & Support Programs
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Get personalized guidance and support from certified keto coaches. Transform your health with expert help.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        
+        {/* Coaching Program 1 */}
+        <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          <div class="relative h-64 bg-gradient-to-br from-rose-200 to-pink-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-8xl mb-3">👩‍⚕️</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Program Image: 1000x800px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+              Personalized
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-3xl font-display font-bold text-gray-900 mb-3">
+              1-on-1 Coaching
+            </h3>
+            <p class="text-gray-600 mb-6 text-lg">
+              12 weeks of personalized coaching with custom meal plans, weekly check-ins, and unlimited support.
+            </p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center text-gray-700">
+                <svg class="w-5 h-5 mr-3 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Weekly 1-on-1 video calls
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-5 h-5 mr-3 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Custom meal plans
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-5 h-5 mr-3 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Daily accountability
+              </li>
+            </ul>
+            <div class="flex items-baseline mb-6">
+              <span class="text-5xl font-bold text-primary-700">$497</span>
+              <span class="text-gray-500 ml-2">/12 weeks</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-4 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg text-lg">
+              Apply for Coaching
+            </a>
+          </div>
+        </div>
+
+        {/* Coaching Program 2 */}
+        <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          <div class="relative h-64 bg-gradient-to-br from-purple-200 to-indigo-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-8xl mb-3">👥</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                  Program Image: 1000x800px
+                </p>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 bg-gradient-to-r from-secondary-600 to-secondary-700 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+              Community
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-3xl font-display font-bold text-gray-900 mb-3">
+              Group Coaching Program
+            </h3>
+            <p class="text-gray-600 mb-6 text-lg">
+              Join a supportive community of women on the same journey. Weekly group calls and exclusive resources.
+            </p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center text-gray-700">
+                <svg class="w-5 h-5 mr-3 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Weekly group coaching calls
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-5 h-5 mr-3 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                Private community access
+              </li>
+              <li class="flex items-center text-gray-700">
+                <svg class="w-5 h-5 mr-3 text-primary-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                </svg>
+                All meal plans included
+              </li>
+            </ul>
+            <div class="flex items-baseline mb-6">
+              <span class="text-5xl font-bold text-primary-700">$97</span>
+              <span class="text-gray-500 ml-2">/month</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center bg-gradient-to-r from-secondary-600 to-secondary-700 hover:from-secondary-700 hover:to-secondary-800 text-white font-bold py-4 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg text-lg">
+              Join Group Coaching
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* 30-Day Challenges Section */}
+  <section id="challenges" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-display font-bold text-gray-900 mb-4">
+          30-Day Transformation Challenges
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Kickstart your keto journey with our structured 30-day challenges. Everything you need to succeed in one place.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        {/* Challenge 1 */}
+        <div class="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-emerald-100">
+          <div class="relative h-56 bg-gradient-to-br from-emerald-200 to-teal-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">🎯</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full text-sm">
+                  Challenge Image: 800x600px
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+              30-Day Keto Reset
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Complete transformation program with daily tasks, meal plans, and workouts.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-bold text-primary-700">$47</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center btn-primary py-3">
+              Start Challenge
+            </a>
+          </div>
+        </div>
+
+        {/* Challenge 2 */}
+        <div class="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-blue-100">
+          <div class="relative h-56 bg-gradient-to-br from-blue-200 to-cyan-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">💪</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full text-sm">
+                  Challenge Image: 800x600px
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+              Keto + Fitness Challenge
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Combine keto nutrition with at-home workouts for maximum results.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-bold text-primary-700">$67</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center btn-primary py-3">
+              Start Challenge
+            </a>
+          </div>
+        </div>
+
+        {/* Challenge 3 */}
+        <div class="bg-gradient-to-br from-fuchsia-50 to-pink-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-fuchsia-100">
+          <div class="relative h-56 bg-gradient-to-br from-fuchsia-200 to-pink-300 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white">
+                <div class="text-7xl mb-3">🧘‍♀️</div>
+                <p class="font-semibold bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full text-sm">
+                  Challenge Image: 800x600px
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-display font-bold text-gray-900 mb-3">
+              Mindful Keto Challenge
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Focus on mindset, stress management, and sustainable keto habits.
+            </p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-bold text-primary-700">$37</span>
+              <span class="text-gray-500 ml-2">one-time</span>
+            </div>
+            <a href="/meal-plans" class="block w-full text-center btn-primary py-3">
+              Start Challenge
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* CTA Section */}
+  <section class="py-20 bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 text-white">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-display font-bold mb-6">
+          Not Sure Which Plan is Right for You?
+        </h2>
+        <p class="text-xl text-primary-100 mb-10">
+          Start with our free resources and discover what works best for your lifestyle and goals.
+        </p>
+        <a href="/free-resources" class="inline-block bg-white text-primary-700 hover:bg-gray-100 font-bold text-lg px-12 py-4 rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl">
+          Get Free Resources
+        </a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
